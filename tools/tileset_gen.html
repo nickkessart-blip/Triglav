@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Triglav Tileset Generator</title>
+<style>
+body{
+    font:14px/1.5 system-ui, sans-serif;
+    background:#1a1d24; color:#e0e0e8;
+    max-width:900px; margin:20px auto; padding:20px;
+}
+h1{ font-size:20px; color:#ffd98d; }
+p{ color:#a0a8b8; }
+button{
+    padding:12px 24px; font-size:16px;
+    background:#4a7a4f; color:#fff;
+    border:none; border-radius:6px; cursor:pointer;
+    margin:16px 0;
+}
+button:hover{ background:#5a9a5f; }
+canvas{
+    background:#0a0d14; border:1px solid #333;
+    image-rendering: pixelated;
+    width:576px; height:96px;
+}
+</style>
+</head>
+<body>
+
+<h1>TRIGLAV — Tileset Generator</h1>
+<p>Нажми кнопку — скачается <b>tileset.png</b>. Положи его в папку <code>maps/tilesets/</code>.</p>
+
+<button id="btn">Скачать tileset.png</button>
+
+<canvas id="cv" width="576" height="96"></canvas>
+
+<script>
+const cv = document.getElementById("cv");
+const ctx = cv.getContext("2d");
+
+function rect(x,y,w,h,color,alpha){
+    ctx.fillStyle = color;
+    ctx.globalAlpha = alpha == null ? 1 : alpha;
+    ctx.fillRect(x,y,w,h);
+    ctx.globalAlpha = 1;
+}
+
+function strokeRect(x,y,w,h,color,th){
+    ctx.strokeStyle = color;
+    ctx.lineWidth = th || 2;
+    ctx.strokeRect(x,y,w,h);
+}
+
+function ellipse(cx,cy,rx,ry,color,alpha){
+    ctx.fillStyle = color;
+    ctx.globalAlpha = alpha == null ? 1 : alpha;
+    ctx.beginPath();
+    ctx.ellipse(cx,cy,rx,ry,0,0,Math.PI*2);
+    ctx.fill();
+    ctx.globalAlpha = 1;
+}
+
+function circle(cx,cy,r,color,alpha){
+    ctx.fillStyle = color;
+    ctx.globalAlpha = alpha == null ? 1 : alpha;
+    ctx.beginPath();
+    ctx.arc(cx,cy,r,0,Math.PI*2);
+    ctx.fill();
+    ctx.globalAlpha = 1;
+}
+
+function strokeCircle(cx,cy,r,color,th){
+    ctx.strokeStyle = color;
+    ctx.lineWidth = th || 2;
+    ctx.beginPath();
+    ctx.arc(cx,cy,r,0,Math.PI*2);
+    ctx.stroke();
+}
+
+const OUT = "#0a0a14";
+
+/* TILE 0: pillar (96×96, спрайт 54×92 в центре) */
+(function(){
+    const ox = 0;
+    const cx = ox + 48;
+
+    ellipse(cx, 92, 22, 4, "#000", 0.22);
+    rect(ox+21, 20, 30, 56, "#626a76", 1);
+    rect(ox+16, 14, 40, 10, "#7b8492", 1);
+    rect(ox+17, 74, 38, 10, "#7b8492", 1);
+    strokeRect(ox+16, 14, 40, 70, "#0b0d13", 2);
+    ctx.strokeStyle = "#aab2bf"; ctx.globalAlpha = 0.25; ctx.lineWidth = 1;
+    ctx.beginPath();
+    ctx.moveTo(ox+27,29); ctx.lineTo(ox+44,29);
+    ctx.moveTo(ox+27,46); ctx.lineTo(ox+44,46);
+    ctx.moveTo(ox+27,63); ctx.lineTo(ox+44,63);
+    ctx.stroke();
+    ctx.globalAlpha = 1;
+})();
+
+/* TILE 1: barrel */
+(function(){
+    const ox = 96;
+    const cx = ox + 48;
+
+    ellipse(cx, 76, 17, 3.5, "#000", 0.2);
+    ellipse(cx, 48, 14, 17, "#865c38", 1);
+    ellipse(cx, 32, 12.5, 6, "#b28254", 0.9);
+    rect(ox+34, 40, 30, 4, "#5c3b23", 0.8);
+    rect(ox+34, 58, 30, 4, "#5c3b23", 0.8);
+    ctx.strokeStyle = "#17110d"; ctx.lineWidth = 2; ctx.globalAlpha = 0.9;
+    ctx.beginPath();
+    ctx.ellipse(cx, 48, 14, 17, 0, 0, Math.PI*2);
+    ctx.stroke();
+    ctx.globalAlpha = 1;
+})();
+
+/* TILE 2: rock */
+(function(){
+    const ox = 192;
+    const cx = ox + 48;
+
+    ellipse(cx, 72, 21, 4, "#000", 0.2);
+    ctx.fillStyle = "#59616d";
+    ctx.beginPath();
+    ctx.moveTo(ox+22, 60);
+    ctx.lineTo(ox+28, 43);
+    ctx.lineTo(ox+42, 33);
+    ctx.lineTo(ox+60, 39);
+    ctx.lineTo(ox+68, 56);
+    ctx.lineTo(ox+55, 67);
+    ctx.lineTo(ox+35, 69);
+    ctx.closePath();
+    ctx.fill();
+    ctx.strokeStyle = "#10131a"; ctx.lineWidth = 2; ctx.globalAlpha = 0.9;
+    ctx.stroke();
+    ctx.globalAlpha = 1;
+
+    ctx.strokeStyle = "#99a2b1"; ctx.globalAlpha = 0.22; ctx.lineWidth = 1.2;
+    ctx.beginPath();
+    ctx.moveTo(ox+31,47); ctx.lineTo(ox+42,39);
+    ctx.moveTo(ox+49,43); ctx.lineTo(ox+59,53);
+    ctx.moveTo(ox+39,61); ctx.lineTo(ox+52,58);
+    ctx.stroke();
+    ctx.globalAlpha = 1;
+})();
+
+/* TILE 3: rune */
+(function(){
+    const ox = 288;
+    const cx = ox + 48;
+
+    ellipse(cx, 48, 23, 6, "#000", 0.12);
+    ctx.strokeStyle = "#8fd3ff"; ctx.globalAlpha = 0.52; ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.moveTo(ox+26, 48);
+    ctx.lineTo(ox+47, 38);
+    ctx.lineTo(ox+68, 48);
+    ctx.lineTo(ox+47, 58);
+    ctx.closePath();
+    ctx.stroke();
+    ctx.globalAlpha = 1;
+
+    ctx.strokeStyle = "#d18bff"; ctx.globalAlpha = 0.4; ctx.lineWidth = 1;
+    ctx.beginPath();
+    ctx.moveTo(ox+40, 47); ctx.lineTo(ox+47, 41);
+    ctx.moveTo(ox+47, 41); ctx.lineTo(ox+54, 47);
+    ctx.moveTo(ox+47, 41); ctx.lineTo(ox+47, 53);
+    ctx.stroke();
+    ctx.globalAlpha = 1;
+})();
+
+/* TILE 4: wall */
+(function(){
+    const ox = 384;
+    const cx = ox + 48;
+
+    ctx.fillStyle = "#656d79";
+    ctx.beginPath();
+    ctx.moveTo(cx, 14);
+    ctx.lineTo(ox+96, 29);
+    ctx.lineTo(cx, 44);
+    ctx.lineTo(ox, 29);
+    ctx.closePath();
+    ctx.fill();
+    ctx.strokeStyle = "#090b11"; ctx.lineWidth = 2; ctx.globalAlpha = 0.95;
+    ctx.stroke();
+    ctx.globalAlpha = 1;
+
+    ctx.fillStyle = "#353d49";
+    ctx.beginPath();
+    ctx.moveTo(ox, 29);
+    ctx.lineTo(cx, 44);
+    ctx.lineTo(ox+96, 29);
+    ctx.lineTo(ox+96, 76);
+    ctx.lineTo(cx, 96);
+    ctx.lineTo(ox, 76);
+    ctx.closePath();
+    ctx.fill();
+    ctx.strokeStyle = "#090b11"; ctx.lineWidth = 2; ctx.globalAlpha = 0.95;
+    ctx.stroke();
+    ctx.globalAlpha = 1;
+
+    ellipse(cx, 94, 24, 4, "#000", 0.18);
+})();
+
+/* TILE 5: gate */
+(function(){
+    const ox = 480;
+    const cx = ox + 48;
+
+    ctx.fillStyle = "#1a101c"; ctx.globalAlpha = 0.98;
+    ctx.beginPath();
+    ctx.moveTo(ox+22, 22); ctx.lineTo(ox+74, 22);
+    ctx.lineTo(ox+74, 80); ctx.lineTo(ox+22, 80);
+    ctx.closePath();
+    ctx.fill();
+    ctx.globalAlpha = 1;
+
+    ctx.strokeStyle = "#b36a8d"; ctx.lineWidth = 3; ctx.globalAlpha = 0.9;
+    ctx.strokeRect(ox+22, 22, 52, 58);
+    ctx.globalAlpha = 1;
+
+    circle(cx, 48, 18, "#7d365c", 0.32);
+    strokeCircle(cx, 48, 18, "#d692b1", 2);
+    circle(cx, 48, 8, "#ffd98d", 0.16);
+})();
+
+document.getElementById("btn").addEventListener("click", () => {
+    const a = document.createElement("a");
+    a.href = cv.toDataURL("image/png");
+    a.download = "tileset.png";
+    a.click();
+});
+</script>
+
+</body>
+</html>
