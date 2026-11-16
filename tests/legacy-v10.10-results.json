@@ -1,0 +1,943 @@
+{
+  "build": "v10.10.0",
+  "releaseDate": "2026-10-26",
+  "engine": "Phaser 3.80.0",
+  "successfulChecks": 90,
+  "routeVerification": "Scripted enemy kills for room/region transitions; separate combat and input checks.",
+  "suites": [
+    {
+      "build": "v10.10.0",
+      "date": "2026-10-25",
+      "checks": [
+        {
+          "name": "Boot: all requested assets available",
+          "pass": true,
+          "details": []
+        },
+        {
+          "name": "Animation manifest loaded",
+          "pass": true
+        },
+        {
+          "name": "Hub pause opens",
+          "pass": true
+        },
+        {
+          "name": "Hub Continue closes pause",
+          "pass": true
+        },
+        {
+          "name": "Hub floors baked",
+          "pass": true
+        },
+        {
+          "name": "W moves upwards in isometric coordinates",
+          "pass": true,
+          "details": {
+            "before": {
+              "x": 0,
+              "y": 0
+            },
+            "after": {
+              "x": 0.5362226423997983,
+              "y": 0.5362226423997983,
+              "animation": "hero_warrior_walk"
+            }
+          }
+        },
+        {
+          "name": "Defensive Q consumes energy and halves damage",
+          "pass": true,
+          "details": {
+            "energy": 65,
+            "loss": 10,
+            "qT": 8,
+            "defense": 3
+          }
+        },
+        {
+          "name": "Pause freezes physics, damage, energy and cooldowns",
+          "pass": true,
+          "details": {
+            "pausedBefore": {
+              "hp": 110,
+              "e": 65,
+              "energy": 65,
+              "q": 8,
+              "enemy": [
+                [
+                  3.9999999500000003,
+                  2
+                ],
+                [
+                  4.999999975,
+                  2
+                ],
+                [
+                  6.000000075,
+                  2
+                ],
+                [
+                  5.95,
+                  3.95
+                ],
+                [
+                  1.975,
+                  4.975
+                ]
+              ]
+            },
+            "pausedAfter": {
+              "hp": 110,
+              "energy": 65,
+              "q": 8,
+              "enemy": [
+                [
+                  3.9999999500000003,
+                  2
+                ],
+                [
+                  4.999999975,
+                  2
+                ],
+                [
+                  6.000000075,
+                  2
+                ],
+                [
+                  5.95,
+                  3.95
+                ],
+                [
+                  1.975,
+                  4.975
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "name": "Esc resumes arena",
+          "pass": true
+        },
+        {
+          "name": "Room transition preserves exact HP and build max HP",
+          "pass": true,
+          "details": {
+            "hp": 67,
+            "maxHp": 155,
+            "energy": 31.099,
+            "shield": 20,
+            "qT": 4.967,
+            "dead": false,
+            "roomCleared": false,
+            "ids": [
+              "vital"
+            ],
+            "items": [],
+            "region": "forest"
+          }
+        },
+        {
+          "name": "Room transition preserves energy, shield and cooldown",
+          "pass": true,
+          "details": {
+            "hp": 67,
+            "maxHp": 155,
+            "energy": 31.099,
+            "shield": 20,
+            "qT": 4.967,
+            "dead": false,
+            "roomCleared": false,
+            "ids": [
+              "vital"
+            ],
+            "items": [],
+            "region": "forest"
+          }
+        },
+        {
+          "name": "Campfire heals immediately",
+          "pass": true,
+          "details": {
+            "hp": 120,
+            "max": 120
+          }
+        },
+        {
+          "name": "Blessing applies before leaving room",
+          "pass": true,
+          "details": {
+            "hp": 155,
+            "maxHp": 155,
+            "energy": 50.39599999999999,
+            "shield": 0,
+            "qT": 0,
+            "dead": false,
+            "roomCleared": true,
+            "ids": [
+              "edge",
+              "fireDash",
+              "bloodKill",
+              "coolEnergy",
+              "shieldDash",
+              "burn",
+              "reach",
+              "storm",
+              "critBush",
+              "vital"
+            ],
+            "items": [],
+            "region": "forest"
+          }
+        },
+        {
+          "name": "Purchased item applies immediately",
+          "pass": true,
+          "details": {
+            "hp": 145,
+            "maxHp": 145,
+            "energy": 50.29699999999999,
+            "shield": 0,
+            "qT": 0,
+            "dead": false,
+            "roomCleared": false,
+            "ids": [],
+            "items": [
+              "s4"
+            ],
+            "region": "forest"
+          }
+        },
+        {
+          "name": "Shop enforces inventory capacity",
+          "pass": true
+        },
+        {
+          "name": "Correct boss: forest",
+          "pass": true,
+          "details": {
+            "type": "boss_forest",
+            "hp": 450
+          }
+        },
+        {
+          "name": "Correct boss: swamp",
+          "pass": true,
+          "details": {
+            "type": "boss_swamp",
+            "hp": 520
+          }
+        },
+        {
+          "name": "Correct boss: stone",
+          "pass": true,
+          "details": {
+            "type": "boss_stone",
+            "hp": 620
+          }
+        },
+        {
+          "name": "Correct boss: ice",
+          "pass": true,
+          "details": {
+            "type": "boss_ice",
+            "hp": 720
+          }
+        },
+        {
+          "name": "Boss telegraph precedes damage and can be dodged",
+          "pass": true,
+          "details": {
+            "tell": {
+              "before": 120,
+              "t": 1
+            },
+            "after": {
+              "hp": 120,
+              "maxHp": 120,
+              "energy": 52.9699999999999,
+              "shield": 0,
+              "qT": 0,
+              "dead": false,
+              "roomCleared": false,
+              "ids": [],
+              "items": [],
+              "region": "forest"
+            }
+          }
+        },
+        {
+          "name": "Class kit and animation: warrior",
+          "pass": true,
+          "details": {
+            "q": 8,
+            "skill": 3,
+            "animation": "hero_warrior_attack"
+          }
+        },
+        {
+          "name": "Class kit and animation: assassin",
+          "pass": true,
+          "details": {
+            "q": 8,
+            "skill": 3,
+            "animation": "hero_assassin_attack"
+          }
+        },
+        {
+          "name": "Class kit and animation: archer",
+          "pass": true,
+          "details": {
+            "q": 8,
+            "skill": 3,
+            "animation": "hero_archer_attack"
+          }
+        },
+        {
+          "name": "Class kit and animation: support",
+          "pass": true,
+          "details": {
+            "q": 8,
+            "skill": 3,
+            "animation": "hero_support_attack"
+          }
+        },
+        {
+          "name": "Class kit and animation: mage",
+          "pass": true,
+          "details": {
+            "q": 8,
+            "skill": 3,
+            "animation": "hero_mage_attack"
+          }
+        },
+        {
+          "name": "Ranged basic attack hits a real enemy",
+          "pass": true,
+          "details": {
+            "shot": 50,
+            "arrow": {
+              "hp": 25,
+              "energy": 60.27699999999992
+            }
+          }
+        },
+        {
+          "name": "Route room 1 clears",
+          "pass": true,
+          "details": {
+            "region": 0,
+            "room": 0,
+            "kind": "lane"
+          }
+        },
+        {
+          "name": "Route room 2 clears",
+          "pass": true,
+          "details": {
+            "region": 0,
+            "room": 1,
+            "kind": "rest"
+          }
+        },
+        {
+          "name": "Route room 3 clears",
+          "pass": true,
+          "details": {
+            "region": 0,
+            "room": 2,
+            "kind": "event"
+          }
+        },
+        {
+          "name": "Route room 4 clears",
+          "pass": true,
+          "details": {
+            "region": 0,
+            "room": 3,
+            "kind": "jungle_safe"
+          }
+        },
+        {
+          "name": "Route room 5 clears",
+          "pass": true,
+          "details": {
+            "region": 0,
+            "room": 4,
+            "kind": "boss"
+          }
+        },
+        {
+          "name": "Route room 6 clears",
+          "pass": true,
+          "details": {
+            "region": 1,
+            "room": 0,
+            "kind": "lane"
+          }
+        },
+        {
+          "name": "Route room 7 clears",
+          "pass": true,
+          "details": {
+            "region": 1,
+            "room": 1,
+            "kind": "rest"
+          }
+        },
+        {
+          "name": "Route room 8 clears",
+          "pass": true,
+          "details": {
+            "region": 1,
+            "room": 2,
+            "kind": "event"
+          }
+        },
+        {
+          "name": "Route room 9 clears",
+          "pass": true,
+          "details": {
+            "region": 1,
+            "room": 3,
+            "kind": "jungle_danger"
+          }
+        },
+        {
+          "name": "Route room 10 clears",
+          "pass": true,
+          "details": {
+            "region": 1,
+            "room": 4,
+            "kind": "boss"
+          }
+        },
+        {
+          "name": "Route room 11 clears",
+          "pass": true,
+          "details": {
+            "region": 2,
+            "room": 0,
+            "kind": "lane"
+          }
+        },
+        {
+          "name": "Route room 12 clears",
+          "pass": true,
+          "details": {
+            "region": 2,
+            "room": 1,
+            "kind": "rest"
+          }
+        },
+        {
+          "name": "Route room 13 clears",
+          "pass": true,
+          "details": {
+            "region": 2,
+            "room": 2,
+            "kind": "event"
+          }
+        },
+        {
+          "name": "Route room 14 clears",
+          "pass": true,
+          "details": {
+            "region": 2,
+            "room": 3,
+            "kind": "jungle_safe"
+          }
+        },
+        {
+          "name": "Route room 15 clears",
+          "pass": true,
+          "details": {
+            "region": 2,
+            "room": 4,
+            "kind": "boss"
+          }
+        },
+        {
+          "name": "Route room 16 clears",
+          "pass": true,
+          "details": {
+            "region": 3,
+            "room": 0,
+            "kind": "lane"
+          }
+        },
+        {
+          "name": "Route room 17 clears",
+          "pass": true,
+          "details": {
+            "region": 3,
+            "room": 1,
+            "kind": "rest"
+          }
+        },
+        {
+          "name": "Route room 18 clears",
+          "pass": true,
+          "details": {
+            "region": 3,
+            "room": 2,
+            "kind": "event"
+          }
+        },
+        {
+          "name": "Route room 19 clears",
+          "pass": true,
+          "details": {
+            "region": 3,
+            "room": 3,
+            "kind": "jungle_danger"
+          }
+        },
+        {
+          "name": "Route room 20 clears",
+          "pass": true,
+          "details": {
+            "region": 3,
+            "room": 4,
+            "kind": "boss"
+          }
+        },
+        {
+          "name": "20-room, four-biome route completed",
+          "pass": true,
+          "details": {
+            "route": [
+              "lane",
+              "rest",
+              "event",
+              "jungle_safe",
+              "boss",
+              "lane",
+              "rest",
+              "event",
+              "jungle_danger",
+              "boss",
+              "lane",
+              "rest",
+              "event",
+              "jungle_safe",
+              "boss",
+              "lane",
+              "rest",
+              "event",
+              "jungle_danger",
+              "boss"
+            ]
+          }
+        },
+        {
+          "name": "Victory recorded and shards banked once",
+          "pass": true,
+          "details": {
+            "won": true,
+            "lastRun": {
+              "heroId": "warrior",
+              "shards": 100,
+              "won": true,
+              "timestamp": 1792961282831,
+              "region": "ice"
+            },
+            "shards": 100,
+            "bosses": 4
+          }
+        },
+        {
+          "name": "Victory returns to hub and unlocks class milestones",
+          "pass": true
+        },
+        {
+          "name": "Training returns to caves without currency loss",
+          "pass": true
+        },
+        {
+          "name": "Death banks shards once and returns to hub",
+          "pass": true
+        },
+        {
+          "name": "Mute persists and invalid legacy save does not destroy v3",
+          "pass": true
+        },
+        {
+          "name": "Music decodes and starts through shared mixer",
+          "pass": true,
+          "details": {
+            "track": "arena_ice",
+            "length": 34.28573696145125,
+            "node": true
+          }
+        },
+        {
+          "name": "No JavaScript exceptions throughout checks",
+          "pass": true,
+          "details": []
+        },
+        {
+          "name": "No missing image, map, manifest or music files",
+          "pass": true,
+          "details": []
+        }
+      ],
+      "warnings": [],
+      "errors": [],
+      "missing": []
+    },
+    {
+      "build": "v10.10.0",
+      "date": "2026-10-26",
+      "checks": [
+        {
+          "name": "Hub layer renders: domain",
+          "pass": true
+        },
+        {
+          "name": "Hub layer renders: hall",
+          "pass": true
+        },
+        {
+          "name": "Hub layer renders: caves",
+          "pass": true
+        },
+        {
+          "name": "Q at a cave staircase changes layer",
+          "pass": true
+        },
+        {
+          "name": "Player cannot walk through a pillar",
+          "pass": true,
+          "details": {
+            "obstacle": {
+              "x": -3,
+              "y": -1,
+              "r": 0.72
+            },
+            "pos": {
+              "x": -4.220000000000001,
+              "y": -1
+            }
+          }
+        },
+        {
+          "name": "Temporary slow expires",
+          "pass": true
+        },
+        {
+          "name": "Attacking prevents immediate bush invisibility",
+          "pass": true
+        },
+        {
+          "name": "Zone timers continue while player waits in bushes",
+          "pass": true
+        },
+        {
+          "name": "Bush stealth activates after the full delay",
+          "pass": true
+        },
+        {
+          "name": "Invulnerability blocks projectile poison as well as damage",
+          "pass": true
+        },
+        {
+          "name": "Shrine grants a revive and the full invulnerability upgrade",
+          "pass": true,
+          "details": {
+            "hp": 60,
+            "max": 120,
+            "left": 1,
+            "invuln": 3.5
+          }
+        },
+        {
+          "name": "Priest starting blessing is granted once per run",
+          "pass": true
+        },
+        {
+          "name": "Priest tier 5 offers a bonus choice without a free full heal",
+          "pass": true,
+          "details": {
+            "open": true,
+            "hp": 40,
+            "max": 120,
+            "used": false,
+            "blessings": 1
+          }
+        },
+        {
+          "name": "Priest bonus choice is consumed once",
+          "pass": true
+        },
+        {
+          "name": "E enters an open gate from nearby",
+          "pass": true
+        },
+        {
+          "name": "Black Idol unlock follows its price and boss requirement",
+          "pass": true
+        },
+        {
+          "name": "New game removes stale last-run state",
+          "pass": true
+        },
+        {
+          "name": "Touch mode exposes interaction and pause controls",
+          "pass": true
+        },
+        {
+          "name": "Downward touch movement moves down, not up",
+          "pass": true,
+          "details": {
+            "x": -0.2474873734152913,
+            "y": -0.2474873734152913
+          }
+        },
+        {
+          "name": "Extended checks have no JavaScript exceptions",
+          "pass": true,
+          "details": []
+        },
+        {
+          "name": "Extended checks have no missing runtime files",
+          "pass": true,
+          "details": []
+        }
+      ],
+      "errors": [],
+      "missing": []
+    },
+    {
+      "build": "v10.10.0",
+      "date": "2026-10-26",
+      "checks": [
+        {
+          "name": "Ultimate executes: warrior",
+          "pass": true,
+          "details": {
+            "cost": 60,
+            "cd": 12,
+            "shield": 0
+          }
+        },
+        {
+          "name": "Ultimate executes: assassin",
+          "pass": true,
+          "details": {
+            "cost": 60,
+            "cd": 12,
+            "shield": 0
+          }
+        },
+        {
+          "name": "Ultimate executes: archer",
+          "pass": true,
+          "details": {
+            "cost": 60,
+            "cd": 12,
+            "shield": 0
+          }
+        },
+        {
+          "name": "Ultimate executes: support",
+          "pass": true,
+          "details": {
+            "cost": 60,
+            "cd": 12,
+            "shield": 3
+          }
+        },
+        {
+          "name": "Ultimate executes: mage",
+          "pass": true,
+          "details": {
+            "cost": 60,
+            "cd": 12,
+            "shield": 0
+          }
+        },
+        {
+          "name": "Regional sprites and animation frames: forest",
+          "pass": true,
+          "details": [
+            {
+              "sprite": "enemy_grunt_forest",
+              "texture": "enemy_grunt_sheet",
+              "animation": "enemy_grunt_forest_idle"
+            },
+            {
+              "sprite": "enemy_grunt_forest",
+              "texture": "enemy_grunt_sheet",
+              "animation": "enemy_grunt_forest_idle"
+            },
+            {
+              "sprite": "enemy_grunt_forest",
+              "texture": "enemy_grunt_sheet",
+              "animation": "enemy_grunt_forest_idle"
+            },
+            {
+              "sprite": "enemy_shooter_forest",
+              "texture": "enemy_shooter_sheet",
+              "animation": "enemy_shooter_forest_idle"
+            },
+            {
+              "sprite": "enemy_charger_forest",
+              "texture": "enemy_charger_sheet",
+              "animation": "enemy_charger_forest_idle"
+            }
+          ]
+        },
+        {
+          "name": "Regional sprites and animation frames: swamp",
+          "pass": true,
+          "details": [
+            {
+              "sprite": "enemy_grunt_swamp",
+              "texture": "enemy_grunt_swamp_sheet",
+              "animation": "enemy_grunt_swamp_idle"
+            },
+            {
+              "sprite": "enemy_grunt_swamp",
+              "texture": "enemy_grunt_swamp_sheet",
+              "animation": "enemy_grunt_swamp_idle"
+            },
+            {
+              "sprite": "enemy_grunt_swamp",
+              "texture": "enemy_grunt_swamp_sheet",
+              "animation": "enemy_grunt_swamp_idle"
+            },
+            {
+              "sprite": "enemy_shooter_swamp",
+              "texture": "enemy_shooter_swamp_sheet",
+              "animation": "enemy_shooter_swamp_idle"
+            },
+            {
+              "sprite": "enemy_charger_swamp",
+              "texture": "enemy_charger_swamp_sheet",
+              "animation": "enemy_charger_swamp_idle"
+            }
+          ]
+        },
+        {
+          "name": "Regional sprites and animation frames: stone",
+          "pass": true,
+          "details": [
+            {
+              "sprite": "enemy_grunt_stone",
+              "texture": "enemy_grunt_stone_sheet",
+              "animation": "enemy_grunt_stone_idle"
+            },
+            {
+              "sprite": "enemy_grunt_stone",
+              "texture": "enemy_grunt_stone_sheet",
+              "animation": "enemy_grunt_stone_idle"
+            },
+            {
+              "sprite": "enemy_grunt_stone",
+              "texture": "enemy_grunt_stone_sheet",
+              "animation": "enemy_grunt_stone_idle"
+            },
+            {
+              "sprite": "enemy_shooter_stone",
+              "texture": "enemy_shooter_stone_sheet",
+              "animation": "enemy_shooter_stone_idle"
+            },
+            {
+              "sprite": "enemy_charger_stone",
+              "texture": "enemy_charger_stone_sheet",
+              "animation": "enemy_charger_stone_idle"
+            }
+          ]
+        },
+        {
+          "name": "Regional sprites and animation frames: ice",
+          "pass": true,
+          "details": [
+            {
+              "sprite": "enemy_grunt_ice",
+              "texture": "enemy_grunt_ice_sheet",
+              "animation": "enemy_grunt_ice_idle"
+            },
+            {
+              "sprite": "enemy_grunt_ice",
+              "texture": "enemy_grunt_ice_sheet",
+              "animation": "enemy_grunt_ice_idle"
+            },
+            {
+              "sprite": "enemy_grunt_ice",
+              "texture": "enemy_grunt_ice_sheet",
+              "animation": "enemy_grunt_ice_idle"
+            },
+            {
+              "sprite": "enemy_shooter_ice",
+              "texture": "enemy_shooter_ice_sheet",
+              "animation": "enemy_shooter_ice_idle"
+            },
+            {
+              "sprite": "enemy_charger_ice",
+              "texture": "enemy_charger_ice_sheet",
+              "animation": "enemy_charger_ice_idle"
+            }
+          ]
+        },
+        {
+          "name": "Telegraph boundary matches isometric damage radius",
+          "pass": true,
+          "details": {
+            "before": 170.67537392754153,
+            "after": 170.67537392754153,
+            "ratio": 0.5,
+            "boundary": 149.34095218659883,
+            "expected": 149.34095218659883
+          }
+        },
+        {
+          "name": "Cancel New Game preserves saved progress",
+          "pass": true
+        },
+        {
+          "name": "All eight music themes decode as stereo",
+          "pass": true,
+          "details": {
+            "decoded": 8,
+            "current": "boss",
+            "channels": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "name": "Final asset smoke has no missing requests",
+          "pass": true,
+          "details": []
+        },
+        {
+          "name": "Final asset smoke has no JavaScript errors",
+          "pass": true,
+          "details": []
+        }
+      ],
+      "errors": [],
+      "missing": []
+    }
+  ],
+  "staticValidation": {
+    "status": "pass",
+    "assets": 108,
+    "animationDefinitions": 116,
+    "spritesheets": 25,
+    "jsFiles": 20,
+    "inlineScripts": 1,
+    "maps": 7,
+    "musicTracks": 8
+  }
+}
