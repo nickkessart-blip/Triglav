@@ -1,0 +1,7 @@
+Use case: stylized-concept. Asset type: production TRANSPARENT game sprite ANIMATION ATLAS for a dark Slavic action roguelite. Exactly FOUR columns by FOUR rows, 16 equal cells in a square 1024x1024 atlas if possible. Each figure fully contained in its cell, generous transparent padding, identical size and feet baseline across poses. True alpha transparency, no backgrounds, NO checkerboard painted, NO text, no labels, no frame lines. Bold near-black outlines, rich FLAT cel-colored forms, expressive white eyes and small dark pupils, compact readable original dark fairy-tale characters, elevated three-quarter camera facing right. All same style as ink-drawn blue-cloaked Slavic warrior, bark spirits and ancient mossy buildings.
+Each COLUMN is the SAME character throughout all FOUR rows. ROW 1 idle, ROW 2 walking stride, ROW 3 clear attack pose, ROW 4 recovery pose. No figure crosses a cell.
+SWAMP biome, muted moss green #4a8a5a, poisonous lime accents, charcoal.
+Column 1 SLIMELING: squat bog spirit formed from dark green sludge, crooked driftwood mask face, roots for arms, lily leaves on back.
+Column 2 SPITTER: thin amphibian creature with hood-like moss head, frog throat sack, long spitting snout, green poison droplets kept within cell. No bow.
+Column 3 DROWNER: bulky drowned bog brute with swollen mossy arms, reeds on back, heavy dragging root club.
+Column 4 VERMIN: coiled fat green swamp serpent with two tiny clawed forelimbs, pale belly, nasty grin, purple swamp fungi on back.
