@@ -1,0 +1,936 @@
+{
+  "version": "v10.10.0",
+  "date": "2026-10-26",
+  "files": [
+    {
+      "path": "AUDIT.md",
+      "bytes": 15500,
+      "sha256": "d329511d254e62eb0a8d93a7b86f99449c912920d5781aa468b53e0fffa4c5ce"
+    },
+    {
+      "path": "DESIGN_DOC.md",
+      "bytes": 13024,
+      "sha256": "455d550fa9a8c86693883e39f8dd8db8ea7262fd40f04102b2c5c7ca2686c944"
+    },
+    {
+      "path": "GAME_BIBLE.md",
+      "bytes": 7701,
+      "sha256": "4b6be4b05fe36be148ce0f9da4c631762bd5131847522d486209bcdf96290a34"
+    },
+    {
+      "path": "IMPLEMENTATION_STATUS.md",
+      "bytes": 9023,
+      "sha256": "5366b1399c38a4f7eeaa6852c7a13ee1579b799e38e411e0eb33b3e7588b5327"
+    },
+    {
+      "path": "README.txt",
+      "bytes": 4458,
+      "sha256": "db8666864f3d36b9f5cdfd89b2f3b58c1f895d5c426f99ec9e91d948d0456232"
+    },
+    {
+      "path": "TEST_RESULTS.json",
+      "bytes": 23578,
+      "sha256": "1ec24067fa6e95c63e02e4e0dd576ac41b0ada31c168d4689c14fabe3c633b8e"
+    },
+    {
+      "path": "apply.bat",
+      "bytes": 1377,
+      "sha256": "f664679fd6fd062ab76da30e9c48067fb3cace17667a08365791bf593bb0ecab"
+    },
+    {
+      "path": "apply.py",
+      "bytes": 9291,
+      "sha256": "9559aaa639fb538a273862eba0a3fe3fb71f897bf3fa7913b3ccfaefee21bdd5"
+    },
+    {
+      "path": "asset-pack.json",
+      "bytes": 15492,
+      "sha256": "7750afc12ef64436b92f3ec4e5aebc6ade7f9aa3f288badb5edd733c13d20087"
+    },
+    {
+      "path": "assets/ART_PROMPTS.json",
+      "bytes": 9223,
+      "sha256": "1f051a1a5dc6ac1f6d53a3707ac3c6d9916365b3d97a7ffc4cfa655b53ebf51d"
+    },
+    {
+      "path": "assets/ENVIRONMENT_PROMPT.txt",
+      "bytes": 2001,
+      "sha256": "39d4bc000ecc108236641868761a5d4b7a89bff1a1667d437fd0be9a4ea7c07f"
+    },
+    {
+      "path": "assets/ICE_PROMPT.txt",
+      "bytes": 1498,
+      "sha256": "fc88bb3b018bb62891e0fe22901ce948b13fba567d70ec8b211c868250975681"
+    },
+    {
+      "path": "assets/STONE_PROMPT.txt",
+      "bytes": 1546,
+      "sha256": "b24452baadf8389b350d073c3f27ec11aa65c232c408e52504e75c0004edf436"
+    },
+    {
+      "path": "assets/SWAMP_PROMPT.txt",
+      "bytes": 1503,
+      "sha256": "5d7daaefe2bca2ea500d6579966f1f5a4a9129c590a8aad03a10fda20b7a12c0"
+    },
+    {
+      "path": "assets/music/arena_forest.mp3",
+      "bytes": 591874,
+      "sha256": "56a617966eed530c234d5aeab704570df342cf0d5e0497a557cc305e8720b410"
+    },
+    {
+      "path": "assets/music/arena_ice.mp3",
+      "bytes": 549660,
+      "sha256": "61a4eae636b302891379931858ce1cc1e1404d493238f8e44dbf24116c7712fa"
+    },
+    {
+      "path": "assets/music/arena_stone.mp3",
+      "bytes": 641193,
+      "sha256": "3db5711c47fecd1910af375fa71614cc3cd3ef12505a644ab2f8b89eeabf4dbf"
+    },
+    {
+      "path": "assets/music/arena_swamp.mp3",
+      "bytes": 732308,
+      "sha256": "a94236ba647a3a4b9aa5042e1edd3de58a585f7b15903de52ddc304e6f31ba0b"
+    },
+    {
+      "path": "assets/music/boss.mp3",
+      "bytes": 481115,
+      "sha256": "c9cde88a491104db46062728ba77dd2c49130d5dc3f89e5bd7263de4588ddd0b"
+    },
+    {
+      "path": "assets/music/caves.mp3",
+      "bytes": 1024879,
+      "sha256": "56bff0ea6428c4760228f514a1661921c1b93702d84d10b70c7fe811d358993c"
+    },
+    {
+      "path": "assets/music/hub.mp3",
+      "bytes": 809631,
+      "sha256": "eca64b95745bd47079b6d12a92d61c30bc822181e7bad9180445d2e1a9397046"
+    },
+    {
+      "path": "assets/music/score.json",
+      "bytes": 1499,
+      "sha256": "3e93faff4f5a9832f2c557f559207c893d0dba13f9c7286ee32c654ef73e4239"
+    },
+    {
+      "path": "assets/music/title.mp3",
+      "bytes": 854352,
+      "sha256": "4b150f1a09d0ae233caf497f5bb387944f16bb25df20301a0d79244cd99d0995"
+    },
+    {
+      "path": "assets/source/bosses.png",
+      "bytes": 2861485,
+      "sha256": "69a621ba8ff56cc92754368ca6413cdf06a584bd1863b7ab8469791555c514db"
+    },
+    {
+      "path": "assets/source/enemies.png",
+      "bytes": 1940570,
+      "sha256": "501ad3ac7f868d6c03649ba56f6751985a249747cefd7af7ba52786717314b39"
+    },
+    {
+      "path": "assets/source/enemies_ice.png",
+      "bytes": 2161112,
+      "sha256": "03a3063e1279a2073631177daf6746db5b6d38c23272da61a556e42dede9b426"
+    },
+    {
+      "path": "assets/source/enemies_stone.png",
+      "bytes": 2024227,
+      "sha256": "e2c1d09e9af7992c0ffc193c679377bb3463fd1ce2a47813a4eb1067c4ac0635"
+    },
+    {
+      "path": "assets/source/enemies_swamp.png",
+      "bytes": 2304291,
+      "sha256": "2c173c4bec0d8c582be89a6baaaf664f5321f599ad198d4f2ee65dc6256e6e94"
+    },
+    {
+      "path": "assets/source/environment.png",
+      "bytes": 2502439,
+      "sha256": "66cb2b2147f4d85006d0764c14ec4152dfdbdf93af35d38aa5656a5aed158c9f"
+    },
+    {
+      "path": "assets/source/heroes.png",
+      "bytes": 1910826,
+      "sha256": "b45de3af4a912e6095c929877da446ba0f0e2de0d0da0482094e04bf3f1e5860"
+    },
+    {
+      "path": "assets/source/npcs.png",
+      "bytes": 2468905,
+      "sha256": "3f609647af68c105330926c3e645e11c3a623c666d1b7f6f8fc3e647e1ee50ce"
+    },
+    {
+      "path": "assets/source/props.png",
+      "bytes": 2024080,
+      "sha256": "b2e8d9920effb863e9ac9aed614a6ff68ec02d9e7ef5cc7abdd2a881df2ea55b"
+    },
+    {
+      "path": "assets/sprites/bld_altar.png",
+      "bytes": 13874,
+      "sha256": "750c0810f0619b79c13466245cab6e2a7d800811c7754153e242487e2539178f"
+    },
+    {
+      "path": "assets/sprites/bld_forge.png",
+      "bytes": 19779,
+      "sha256": "ade35cc611600087a54f1783641aabe5c64f91c9a9098f63a9f512a874a4a102"
+    },
+    {
+      "path": "assets/sprites/bld_fountain.png",
+      "bytes": 13667,
+      "sha256": "bc3d46b402ae72a6adf464409548dcf7c83c3958b3caf34cdc30426da77e7f89"
+    },
+    {
+      "path": "assets/sprites/bld_ossuary.png",
+      "bytes": 20265,
+      "sha256": "78007a39f975beee5f9aedf196df634fa5bf830970c2328c5bae6a479a12cd4a"
+    },
+    {
+      "path": "assets/sprites/bld_portal.png",
+      "bytes": 18646,
+      "sha256": "51f2fa2e8bb1a7ea10625ca5af17a30e9b14ada3110575d7d8b5c7850bc7b853"
+    },
+    {
+      "path": "assets/sprites/bld_shop.png",
+      "bytes": 21741,
+      "sha256": "eceb488fe60c6c0572d563019b52c4410a6c0d372facd2e5bf2f6710abb88f20"
+    },
+    {
+      "path": "assets/sprites/bld_shrine.png",
+      "bytes": 12677,
+      "sha256": "c316db477a4af3ad0d40830c2356e9a289c2958f593a5c5cd066d6686484ae9f"
+    },
+    {
+      "path": "assets/sprites/bld_throne.png",
+      "bytes": 15759,
+      "sha256": "bbb4b143422dd91bfc45490a2a0826bb51f0730cd789b512d563e697fe27ec3c"
+    },
+    {
+      "path": "assets/sprites/bld_tower.png",
+      "bytes": 18483,
+      "sha256": "45c72b036cc2f84c14342ca03cc0b9887073be671bb18ba4551694db14b51162"
+    },
+    {
+      "path": "assets/sprites/bld_training.png",
+      "bytes": 15877,
+      "sha256": "bbb68a0b3fcbcd0986896e65a565dfc1f9facf227fc19a399195d1f292587685"
+    },
+    {
+      "path": "assets/sprites/camp_alchemists.png",
+      "bytes": 16085,
+      "sha256": "a543ce3657f6b20d491c0a2838a308509d1e712e933439e2ddd0e30887f4ed9c"
+    },
+    {
+      "path": "assets/sprites/camp_hunters.png",
+      "bytes": 17131,
+      "sha256": "f42625abb5ffe5737825d82a27e0c23334c362b435b7d9fb82457f77fb7e17b6"
+    },
+    {
+      "path": "assets/sprites/camp_priests.png",
+      "bytes": 15683,
+      "sha256": "8747411e8c54fc6e61183e01283eb42c01dcce94772663971620491c4234537f"
+    },
+    {
+      "path": "assets/sprites/dark_throne.png",
+      "bytes": 17605,
+      "sha256": "b196fb93e51fcd025f3a5ae796995cf77387ab616c2ee56eb763561d1d8d23a3"
+    },
+    {
+      "path": "assets/sprites/deco_bones.png",
+      "bytes": 6469,
+      "sha256": "58f6fb4e24d8e692139ed9d490d1585769b6eb55583907380d17ffa44e7ddbd7"
+    },
+    {
+      "path": "assets/sprites/deco_bush.png",
+      "bytes": 4999,
+      "sha256": "cdff50422a9380dfae7ddcd742e5d17c33e75adde606f2d0d51abd8fdd1ef389"
+    },
+    {
+      "path": "assets/sprites/deco_campfire.png",
+      "bytes": 5885,
+      "sha256": "d5596b92387fb99b0b445aa975d0c5a3fc171a99f3d4e1a4afcf10cf863a1b44"
+    },
+    {
+      "path": "assets/sprites/deco_cliff.png",
+      "bytes": 11130,
+      "sha256": "598191ba31d323c8499c0334cd811c0d2aaf8909fedf8a7a90de4e144e3d99c9"
+    },
+    {
+      "path": "assets/sprites/deco_dead_tree.png",
+      "bytes": 13443,
+      "sha256": "3ac48c306bf3970adfac5e249fc418c9c6706785c5a17fe93d367e4779aae401"
+    },
+    {
+      "path": "assets/sprites/deco_fern.png",
+      "bytes": 7978,
+      "sha256": "26bc70387d9d083ee35fed9f58e0a16cba06ac54aef8b1a74bf69f09700aced6"
+    },
+    {
+      "path": "assets/sprites/deco_hill.png",
+      "bytes": 5957,
+      "sha256": "73cec910a2c3fe0b225f33d175200ff6a4436fa54f5f4dcc04daa5eab8f6b06c"
+    },
+    {
+      "path": "assets/sprites/deco_ice_crystal.png",
+      "bytes": 10420,
+      "sha256": "617af4a5735b1c42124a264158f36ab59abe99534eac8dde44097785f8c6d565"
+    },
+    {
+      "path": "assets/sprites/deco_rock.png",
+      "bytes": 5957,
+      "sha256": "73cec910a2c3fe0b225f33d175200ff6a4436fa54f5f4dcc04daa5eab8f6b06c"
+    },
+    {
+      "path": "assets/sprites/deco_sign.png",
+      "bytes": 5646,
+      "sha256": "56727802e57b97f6e681ff0b9f0fe5c4689a663090225f9e911e3b1cf1177d58"
+    },
+    {
+      "path": "assets/sprites/deco_torch.png",
+      "bytes": 4862,
+      "sha256": "b29bb3356f87682f0e98195b7f5be5d4b9897da8a01ad7ceb501d8cdaeca7b35"
+    },
+    {
+      "path": "assets/sprites/deco_tree.png",
+      "bytes": 12412,
+      "sha256": "f39adfe784d2fb0cf0bd5514b0da33ab3760fff7db7c284e589388464ac3f693"
+    },
+    {
+      "path": "assets/sprites/deco_tree2.png",
+      "bytes": 15512,
+      "sha256": "d0296a804856eec37ef7506dbaf390eee4c096cf11a22295dad8a24a1ae92bef"
+    },
+    {
+      "path": "assets/sprites/deco_waterfall.png",
+      "bytes": 30234,
+      "sha256": "34fb6077c25152eefcb615f9cd9ca6e9c8894857721b85212d2b4b826ed336bc"
+    },
+    {
+      "path": "assets/sprites/enemy_bomber.png",
+      "bytes": 7427,
+      "sha256": "914741bff283d875e49fe9d0bbe04364f337eb5bc7010e879a59ec4be596201a"
+    },
+    {
+      "path": "assets/sprites/enemy_bomber_forest.png",
+      "bytes": 7427,
+      "sha256": "914741bff283d875e49fe9d0bbe04364f337eb5bc7010e879a59ec4be596201a"
+    },
+    {
+      "path": "assets/sprites/enemy_bomber_ice.png",
+      "bytes": 6531,
+      "sha256": "55d4eeef3f45011ed86f673198912b81285c99aed8de1ba889403b82dd83ebb8"
+    },
+    {
+      "path": "assets/sprites/enemy_bomber_ice_sheet.png",
+      "bytes": 26987,
+      "sha256": "94e84564f98b8015adb0ac23862983954b0e416009305aa24bb936ba0d0c89f3"
+    },
+    {
+      "path": "assets/sprites/enemy_bomber_sheet.png",
+      "bytes": 26820,
+      "sha256": "0682bb389a75d27bc966d87bc2a2c0b5641ca08d0efb3a6eb1c7bc3927cfd621"
+    },
+    {
+      "path": "assets/sprites/enemy_bomber_stone.png",
+      "bytes": 5207,
+      "sha256": "6a44e129c9fe04d11abbff1b226323a9cd712a58e52e281c03513a2bec1bf4aa"
+    },
+    {
+      "path": "assets/sprites/enemy_bomber_stone_sheet.png",
+      "bytes": 24679,
+      "sha256": "a0623c4b5045438ff09f101aecc134fbbcbf83424badacc0e55cbd9ca178f237"
+    },
+    {
+      "path": "assets/sprites/enemy_bomber_swamp.png",
+      "bytes": 9866,
+      "sha256": "191bcb1878580a02658736f11bc67b1eac96d3b8071bb7614e398fff1e06e135"
+    },
+    {
+      "path": "assets/sprites/enemy_bomber_swamp_sheet.png",
+      "bytes": 36614,
+      "sha256": "14db3cc9eaecc542cb3a4c153a5e1ae9b6e596a48eb7fbc82caba352b5a1849b"
+    },
+    {
+      "path": "assets/sprites/enemy_boss.png",
+      "bytes": 24776,
+      "sha256": "c872dfb3145e0ad56a65c3cffee32cbc4a216f927189a004103147912aee8256"
+    },
+    {
+      "path": "assets/sprites/enemy_boss_forest.png",
+      "bytes": 24776,
+      "sha256": "c872dfb3145e0ad56a65c3cffee32cbc4a216f927189a004103147912aee8256"
+    },
+    {
+      "path": "assets/sprites/enemy_boss_forest_sheet.png",
+      "bytes": 54681,
+      "sha256": "b0f176cbb42455854f4d7f0f20a3876a190a0e6922ac39be0779271164cde104"
+    },
+    {
+      "path": "assets/sprites/enemy_boss_ice.png",
+      "bytes": 26126,
+      "sha256": "8b5b652dff89a62d555085bbe5053e51cfd36c012d55133d78f5eb398cc9c493"
+    },
+    {
+      "path": "assets/sprites/enemy_boss_ice_sheet.png",
+      "bytes": 59702,
+      "sha256": "ad9ac3ab0e8a12c9e5acfea8505ff4e02daf768b6d8d753118bdcb0446f240bb"
+    },
+    {
+      "path": "assets/sprites/enemy_boss_stone.png",
+      "bytes": 30360,
+      "sha256": "374ec28145cc5697531e2c10463d6ff68b1865a6e441b2e453ae6f5911d22be9"
+    },
+    {
+      "path": "assets/sprites/enemy_boss_stone_sheet.png",
+      "bytes": 62405,
+      "sha256": "7eabea817d1b10790b37dbd1058d820d314c66453a48a77f2145156857eb7c88"
+    },
+    {
+      "path": "assets/sprites/enemy_boss_swamp.png",
+      "bytes": 28889,
+      "sha256": "974d6e4d2468e1d979f215c2db3fc77919c897665758600a56a010949f745dd6"
+    },
+    {
+      "path": "assets/sprites/enemy_boss_swamp_sheet.png",
+      "bytes": 61909,
+      "sha256": "b1e5b2aee7da6f8d95892cf8350916baebbed68cb00ec7d6e09738a0f7c28da1"
+    },
+    {
+      "path": "assets/sprites/enemy_charger.png",
+      "bytes": 7467,
+      "sha256": "2e6c70a5566b253abfec09d855367ec7da72fd393753b01651ef2bd9508604ef"
+    },
+    {
+      "path": "assets/sprites/enemy_charger_forest.png",
+      "bytes": 7467,
+      "sha256": "2e6c70a5566b253abfec09d855367ec7da72fd393753b01651ef2bd9508604ef"
+    },
+    {
+      "path": "assets/sprites/enemy_charger_ice.png",
+      "bytes": 8279,
+      "sha256": "7bd865b2cca49bbbb18883ad0e9287153d70f6193289a16dba34ac551a9355d5"
+    },
+    {
+      "path": "assets/sprites/enemy_charger_ice_sheet.png",
+      "bytes": 34718,
+      "sha256": "acaa36593064a87c801c93f8366bc519c5d478ff4a160180c1d4e58d30e94034"
+    },
+    {
+      "path": "assets/sprites/enemy_charger_sheet.png",
+      "bytes": 30864,
+      "sha256": "b8e20b58b08dc252f288589e41c11cfd4080250d285e275b4ce11c453d3696a9"
+    },
+    {
+      "path": "assets/sprites/enemy_charger_stone.png",
+      "bytes": 8839,
+      "sha256": "e57b331bc3550df4319e2493e388d0cc0fb72a2817a29953c47e9cea602e634c"
+    },
+    {
+      "path": "assets/sprites/enemy_charger_stone_sheet.png",
+      "bytes": 36018,
+      "sha256": "3d107a9808b268fd93cfcd9d0e9dec6c3b719f4b1095f35dbea5c3cd8f080143"
+    },
+    {
+      "path": "assets/sprites/enemy_charger_swamp.png",
+      "bytes": 9138,
+      "sha256": "042111ec3f68a39f1974284c73ac01083346e1b48f44db9c05dc73af2688e94d"
+    },
+    {
+      "path": "assets/sprites/enemy_charger_swamp_sheet.png",
+      "bytes": 39389,
+      "sha256": "da89663850931818813e7a9c9cd1d4100fdabfd2253ff2f6203bc52dbfb280b1"
+    },
+    {
+      "path": "assets/sprites/enemy_grunt.png",
+      "bytes": 8541,
+      "sha256": "dfaf2f84cf4d29881eed82d4b9275416660a23072a29ee40439127ea40143834"
+    },
+    {
+      "path": "assets/sprites/enemy_grunt_forest.png",
+      "bytes": 8541,
+      "sha256": "dfaf2f84cf4d29881eed82d4b9275416660a23072a29ee40439127ea40143834"
+    },
+    {
+      "path": "assets/sprites/enemy_grunt_ice.png",
+      "bytes": 9546,
+      "sha256": "b296f3c5c88b3bcdcbe849a195159ccb292168c70a06b00d5b4ba9168645c550"
+    },
+    {
+      "path": "assets/sprites/enemy_grunt_ice_sheet.png",
+      "bytes": 38405,
+      "sha256": "975670572e076d73b68761da903a77747743a75b300a83d9fe2fe831c4cc5a81"
+    },
+    {
+      "path": "assets/sprites/enemy_grunt_sheet.png",
+      "bytes": 34644,
+      "sha256": "73df0395e5951b8e0fd03d9a564c0c16094d3181f0a9189e4e148c34ad4a33f8"
+    },
+    {
+      "path": "assets/sprites/enemy_grunt_stone.png",
+      "bytes": 9541,
+      "sha256": "626e5b8adaae62f7e4d8517609ebda3a80ef07ffd7a9ba43fffbb068dd15e3d9"
+    },
+    {
+      "path": "assets/sprites/enemy_grunt_stone_sheet.png",
+      "bytes": 38061,
+      "sha256": "a33bb90a6fcdbf265d506f8f8e331c1da61e2f28ca2277076ee6e67ddf091236"
+    },
+    {
+      "path": "assets/sprites/enemy_grunt_swamp.png",
+      "bytes": 9659,
+      "sha256": "c31e4771525e388e2aee770e992009e1f370b17287684152eb53646acac7f94b"
+    },
+    {
+      "path": "assets/sprites/enemy_grunt_swamp_sheet.png",
+      "bytes": 33724,
+      "sha256": "008bd77d9abea84316292205b3ea2c1854875e763f4f9cb7c6c14994f6ac817e"
+    },
+    {
+      "path": "assets/sprites/enemy_shooter.png",
+      "bytes": 7275,
+      "sha256": "f9ac327addc5781f99f7fb196d8c2febae1cd0d3cc83b858e95c87839d5c4e04"
+    },
+    {
+      "path": "assets/sprites/enemy_shooter_forest.png",
+      "bytes": 7275,
+      "sha256": "f9ac327addc5781f99f7fb196d8c2febae1cd0d3cc83b858e95c87839d5c4e04"
+    },
+    {
+      "path": "assets/sprites/enemy_shooter_ice.png",
+      "bytes": 9383,
+      "sha256": "4cb9753ea119415ffb140abb9f9b70ee3e87d2e4ab73a91db35f63ab72bf2c1e"
+    },
+    {
+      "path": "assets/sprites/enemy_shooter_ice_sheet.png",
+      "bytes": 36550,
+      "sha256": "ccf767252dc5302ef823b5bdfaa0527cd185646abdebd7f2dec6e8b1da95759c"
+    },
+    {
+      "path": "assets/sprites/enemy_shooter_sheet.png",
+      "bytes": 29442,
+      "sha256": "d99d3e6f38e2eae0ba7454c4ea4f1ae8e9827d33dcaf0944c12956203ee0997a"
+    },
+    {
+      "path": "assets/sprites/enemy_shooter_stone.png",
+      "bytes": 7769,
+      "sha256": "3ccb4275e377f0bb926908c3fffccf2abf29ad08b291a84ad7fbb57585da8501"
+    },
+    {
+      "path": "assets/sprites/enemy_shooter_stone_sheet.png",
+      "bytes": 28014,
+      "sha256": "93948f8ac3699714cb30a2951a44f67eb39ab5bab780690732601661f05e1b09"
+    },
+    {
+      "path": "assets/sprites/enemy_shooter_swamp.png",
+      "bytes": 7017,
+      "sha256": "b2ef14850c89ebc0be3a8d406c495e0d4630ec3c7efdd5b3a31c4686ecec5600"
+    },
+    {
+      "path": "assets/sprites/enemy_shooter_swamp_sheet.png",
+      "bytes": 28341,
+      "sha256": "2fee6bf9d19167310e79418577c91680d443d9acaa1d2cd401bee4071d1fdc03"
+    },
+    {
+      "path": "assets/sprites/god.png",
+      "bytes": 9583,
+      "sha256": "13a59593c209c7a7973dae93e96104df68a72f846101b6e0dd7b4cb8ae86a2d7"
+    },
+    {
+      "path": "assets/sprites/hero_archer.png",
+      "bytes": 9011,
+      "sha256": "454c8de2b711dc4a0026bea8ddb34b1508bf72faa873811c5bc2a5ee9c575619"
+    },
+    {
+      "path": "assets/sprites/hero_archer_sheet.png",
+      "bytes": 32912,
+      "sha256": "8e16868743fce72fd25b264753bc985df9e5554b4b18f9c0094bda8011bca4ba"
+    },
+    {
+      "path": "assets/sprites/hero_assassin.png",
+      "bytes": 8689,
+      "sha256": "fc3e9494dc2b7b829ed9015f24588a97c9337f313ee473d30d803dfc1e2bf297"
+    },
+    {
+      "path": "assets/sprites/hero_assassin_sheet.png",
+      "bytes": 29781,
+      "sha256": "00d267dbb8a8c6f53b33d50f4e5080530ec712005e2fdc856905a4e5dc2293e7"
+    },
+    {
+      "path": "assets/sprites/hero_mage.png",
+      "bytes": 9700,
+      "sha256": "29171623ca498a1ad7b5388330cbb8e214940c06779d6a5093be024bc8d5272d"
+    },
+    {
+      "path": "assets/sprites/hero_mage_sheet.png",
+      "bytes": 35916,
+      "sha256": "2e7358089e984db73bf2ad727a8e6245d682e46ad0bcf7cde5910901602c9bbd"
+    },
+    {
+      "path": "assets/sprites/hero_support.png",
+      "bytes": 10272,
+      "sha256": "4da7710af5f4004aef9451f5b4168fcecbe1a41201a979fc91bfed4150191557"
+    },
+    {
+      "path": "assets/sprites/hero_support_sheet.png",
+      "bytes": 39897,
+      "sha256": "6992039a4b56ee2208dca80e5bcb36a7d19a63896e772450fae3cab27db5b4b2"
+    },
+    {
+      "path": "assets/sprites/hero_warrior.png",
+      "bytes": 8600,
+      "sha256": "723ab4a18d73d333cb076cb87ade2f7099d850dbd88dbdc331e54b5bee2e7d5d"
+    },
+    {
+      "path": "assets/sprites/hero_warrior_sheet.png",
+      "bytes": 35451,
+      "sha256": "abf87bbb4533344efe84f03eda1a59d727cdc76bf20ecbd13c3f8c5600255a4a"
+    },
+    {
+      "path": "assets/sprites/ladder.png",
+      "bytes": 8569,
+      "sha256": "438dc9bd6db0c82f6721bf777a097d557e9eb8805863865b0348915af440eb6f"
+    },
+    {
+      "path": "assets/sprites/ladder_down.png",
+      "bytes": 9436,
+      "sha256": "bf2a7fa392c33a357de5747b55e08050625885b2f3410064448e57ad6484be2d"
+    },
+    {
+      "path": "assets/sprites/npc_child.png",
+      "bytes": 4371,
+      "sha256": "38bf5b4a3b4017d229391a7af50078ce45d8b545837118cee670078a2db44007"
+    },
+    {
+      "path": "assets/sprites/npc_guard.png",
+      "bytes": 8241,
+      "sha256": "9527889227b64b4b292d3b2becda567eb33438dddf6c621db934865311f2f42a"
+    },
+    {
+      "path": "assets/sprites/npc_merchant.png",
+      "bytes": 7041,
+      "sha256": "266c1e68380555564028c15cc0cc97943f6b966345f5dfdfbbb6639db544565b"
+    },
+    {
+      "path": "assets/sprites/portrait_archer.png",
+      "bytes": 75568,
+      "sha256": "0c189ec1a271f37416559de37f33f0991866411c921c906966ae8323977471ed"
+    },
+    {
+      "path": "assets/sprites/portrait_assassin.png",
+      "bytes": 72169,
+      "sha256": "06676df4657aae44c99f3b3b84291d3c6c1c8f5f87b1d9fcf03195b6c6985656"
+    },
+    {
+      "path": "assets/sprites/portrait_mage.png",
+      "bytes": 80777,
+      "sha256": "063483f2d0d6e1dbe236fa301d8521b68d4bb1bf394dacb85335f90f7b7a5502"
+    },
+    {
+      "path": "assets/sprites/portrait_support.png",
+      "bytes": 90249,
+      "sha256": "c856369c4696f69a1941abf02da9511ee7936f5eed37bf7c2755a785ada9b5ba"
+    },
+    {
+      "path": "assets/sprites/portrait_warrior.png",
+      "bytes": 76519,
+      "sha256": "a0d8c10e6238091050644669745e62451265d4a04447920c577f83b985622d97"
+    },
+    {
+      "path": "assets/sprites/reward_chest.png",
+      "bytes": 7266,
+      "sha256": "da8f286770c84dbd55dbd61549e7c256f5716d004a1fa5b15ed616e9d7e448c5"
+    },
+    {
+      "path": "assets/sprites/room_barrel.png",
+      "bytes": 4225,
+      "sha256": "82ec4009b5876c8d0f8f7c3e70b40935492590e2a4b869be5d18216b76a5cc7b"
+    },
+    {
+      "path": "assets/sprites/room_gate.png",
+      "bytes": 13818,
+      "sha256": "b49bb0004c7a7705eb40a5563e0a1c2849ea609984dc3cf1eae1c106d8189a9e"
+    },
+    {
+      "path": "assets/sprites/room_pillar.png",
+      "bytes": 7402,
+      "sha256": "6a4370485b0523eaeb1cbeddbc51f69c63cb7799d1b3f6967ced873f073ff16e"
+    },
+    {
+      "path": "assets/sprites/room_rock.png",
+      "bytes": 4729,
+      "sha256": "74f3b181c2dfedde912cb1198f1b023fa639ab72411304ab687e00fa405ad78f"
+    },
+    {
+      "path": "assets/sprites/room_rune.png",
+      "bytes": 7655,
+      "sha256": "a2481c8b46472c973a2bf69657dec58e5034f0cf5bd5e4af6577e27fa1784481"
+    },
+    {
+      "path": "assets/sprites/room_wall.png",
+      "bytes": 10896,
+      "sha256": "e84d44573cf05c15e671d185938a9d36c72a08b4e746af9788af78cf3be5522a"
+    },
+    {
+      "path": "assets/sprites/spirit_lada.png",
+      "bytes": 16275,
+      "sha256": "f1a9ae5ceef7c538a3afed75e4c2880c08ce9501e87b9555b673d3ce8038d841"
+    },
+    {
+      "path": "assets/sprites/spirit_morana.png",
+      "bytes": 12767,
+      "sha256": "ce3c725f8c8926ee92e4a95fdd33e1298d6dea302fb39df9d9cd157efb846459"
+    },
+    {
+      "path": "assets/sprites/spirit_perun.png",
+      "bytes": 18225,
+      "sha256": "5ca6acf2ae0ea9f0e07a867c9f1adc8c26eb987be218761a828ec2f9e08ab27d"
+    },
+    {
+      "path": "assets/sprites/spirit_stribog.png",
+      "bytes": 14657,
+      "sha256": "a3396a60e803a378e83f0a9a8fdb148843d2595bd5e9d9f9735b574c3cbb5b06"
+    },
+    {
+      "path": "assets/sprites/spirit_veles.png",
+      "bytes": 13814,
+      "sha256": "1c473f60bc9875304d426b8ada9dd24627ef4b8127e3b94a539f6195d10d69f7"
+    },
+    {
+      "path": "assets/sprites/spy_shadow.png",
+      "bytes": 5270,
+      "sha256": "3589a9121445a9fd748c846297799dd3eb59c402775b54549e77616c0497e00e"
+    },
+    {
+      "path": "assets/ui/menu.jpg",
+      "bytes": 483550,
+      "sha256": "3a2f01844f43d00058527c36e5dd0f03411b11382eb1ba15130302239ad2514e"
+    },
+    {
+      "path": "content.json",
+      "bytes": 25020,
+      "sha256": "141871d5f92327477a4a1160d8004a4a76b08166b41da3349ab9dbe31a3939a7"
+    },
+    {
+      "path": "index.html",
+      "bytes": 3615,
+      "sha256": "f5dd3047769685848f81f6aeb3dba21d29a1b90487e41690cd89674cfd5554e3"
+    },
+    {
+      "path": "js/arena.js",
+      "bytes": 66434,
+      "sha256": "4c5bf8445b861869240e106ba3e49e9121cb8e091dba10b949146e367b788caa"
+    },
+    {
+      "path": "js/audio.js",
+      "bytes": 5950,
+      "sha256": "931e9f12ba2043e190cdab1e00a6b132b9edd3dc91db8ce18148462196af892b"
+    },
+    {
+      "path": "js/combat.js",
+      "bytes": 14429,
+      "sha256": "6dbe2236953364541d0286027645a1f372c7b61d243553b92b64b1fe55133bc2"
+    },
+    {
+      "path": "js/content-loader.js",
+      "bytes": 2448,
+      "sha256": "d5a88c78603566c700204445c06cd4204012b672657a99aae7c10b1b57678c21"
+    },
+    {
+      "path": "js/content.json",
+      "bytes": 1572,
+      "sha256": "34ff4bd314685dc6de728ac97c94e8b0a7bff47bfdbd934098b5b4c1d5457e0a"
+    },
+    {
+      "path": "js/data.js",
+      "bytes": 58833,
+      "sha256": "4a158ab507a11f51a004dad75dbfcc0d83541e900faa366096cd693f8494d4bc"
+    },
+    {
+      "path": "js/libs/phaser.min.js",
+      "bytes": 1183145,
+      "sha256": "705c8fbc809fa353d7d84f267ebabffaf705bfd6ce8727f01abdc36e817644b2"
+    },
+    {
+      "path": "js/main.js",
+      "bytes": 10606,
+      "sha256": "566a2031fb3976f35f8e50b3d3a8853d792e9bfebae73e6c2a5a55026c605d5e"
+    },
+    {
+      "path": "js/mapData.js",
+      "bytes": 11934,
+      "sha256": "d3af036321d13736ef5421b02fc0f33df36a9c8fb0461df32c4a5685803b2c8d"
+    },
+    {
+      "path": "js/mapLoader.js",
+      "bytes": 5268,
+      "sha256": "338f59dfaac57abd20c19a19b28b78676eb14c0935183330a586a3348c04b3a5"
+    },
+    {
+      "path": "js/physics.js",
+      "bytes": 6869,
+      "sha256": "e372ba60e8ba9f3680abf3dc29112b18ca6df365b22b7a4e7afb551ce50eebf3"
+    },
+    {
+      "path": "js/presentation.js",
+      "bytes": 19308,
+      "sha256": "beced4ec943f7537c7c6e968470e28a536d4fd4f2661d17e2ac3ca4088aebe55"
+    },
+    {
+      "path": "js/roomManager.js",
+      "bytes": 71860,
+      "sha256": "0778745a9a8441a98f6e7bdff6dd26c7ab5d2891c5026bcda421f851a22aaf87"
+    },
+    {
+      "path": "js/scenes/boot.js",
+      "bytes": 2316,
+      "sha256": "30e5609831f0b59eb2649e027341380a9927dcb461e824b74e5d083a8e1979b6"
+    },
+    {
+      "path": "js/scenes/hub.js",
+      "bytes": 34123,
+      "sha256": "ac3aba1cafc80190488cd34ef51a1d964f7973f3b3beb25139b89248cf9edc69"
+    },
+    {
+      "path": "js/scenes/hub_layers.js",
+      "bytes": 24235,
+      "sha256": "aca9548282e7685776bba0118cbd3afb52ec1b46b15fb54aac9d93c21b3aeb09"
+    },
+    {
+      "path": "js/scenes/select.js",
+      "bytes": 4540,
+      "sha256": "c6e82f970c7d94ea123118bf39ee85c4961f09beba2449681a79db18ca85d9c4"
+    },
+    {
+      "path": "js/scenes/settings.js",
+      "bytes": 3652,
+      "sha256": "ac73bbbe4df53bc954fae6b55b99ba139b7a04c06fd53d3fa2f725b7e4b9ff8f"
+    },
+    {
+      "path": "js/scenes/title.js",
+      "bytes": 3515,
+      "sha256": "5ec087de72a436ac36c36596d3806b971d78ece72153bca8175fdafeb921e0be"
+    },
+    {
+      "path": "js/textures.js",
+      "bytes": 57759,
+      "sha256": "682ad052673b69174f12e6680ae9b8d33d396e2b9428f4f4f748118d2fcb2517"
+    },
+    {
+      "path": "js/vfx.js",
+      "bytes": 9429,
+      "sha256": "ee6220df25c104013063d6091fc784f62d6b52548c45b5c2a0716901285166c7"
+    },
+    {
+      "path": "js/waveManager.js",
+      "bytes": 4971,
+      "sha256": "3a9eb7497655b0ae851e2510be5491b6c75b829b9bfdb4c75f0e965c3a7685c8"
+    },
+    {
+      "path": "maps/rooms/boss.json",
+      "bytes": 6420,
+      "sha256": "675f5de81b1f63e37148987ff63a05e71afb1794ff91cb4c12376787c5d398fc"
+    },
+    {
+      "path": "maps/rooms/event.json",
+      "bytes": 3834,
+      "sha256": "64bd0dc96afee6b133d82d67b037f9cbbbefe877e7c7389721f27634e1e67c69"
+    },
+    {
+      "path": "maps/rooms/jungle_danger.json",
+      "bytes": 7264,
+      "sha256": "ee2fb4eb4f51072f3f2af0590887ff0cca7e1be5a1380b7a2f27d54311c4ba50"
+    },
+    {
+      "path": "maps/rooms/jungle_safe.json",
+      "bytes": 5936,
+      "sha256": "894e12c0adbe36edcce44bf8a536d8292233eb13da3b4e90d445ca7ce6a0df48"
+    },
+    {
+      "path": "maps/rooms/lane.json",
+      "bytes": 7239,
+      "sha256": "14ed0a783921f377f5724d2015734e3cfc6aa51fce2c92878a7f199d7ea6bcd5"
+    },
+    {
+      "path": "maps/rooms/rest.json",
+      "bytes": 3824,
+      "sha256": "2060824e48a033fadd0cc3d9292a89a6d09a1671fa59ee167358214c6db9b9a4"
+    },
+    {
+      "path": "maps/rooms/training.json",
+      "bytes": 6851,
+      "sha256": "e76cff37df0037caaa93defb28aaea059e228a8538045836c5b40973c8cb7959"
+    },
+    {
+      "path": "maps/tilesets/tileset.png",
+      "bytes": 12721,
+      "sha256": "36dcb3813b74e86a344d9b4d3e8c641ed2d27d71bbbce410225cc6b470ca72d7"
+    },
+    {
+      "path": "maps/tilesets/triglav.tsx",
+      "bytes": 234,
+      "sha256": "366f6b8dc8d4bfdfa87b2a1bf495cd5b7bfae6e13730e05482b2a8ec02ea8e5f"
+    },
+    {
+      "path": "package.json",
+      "bytes": 369,
+      "sha256": "23136cd1c0d966b92ddf935c36d4ef371a9258e9df140a598e867d0bb304aa07"
+    },
+    {
+      "path": "server.py",
+      "bytes": 1136,
+      "sha256": "e48845e3ff15c571c21fb72646dde712356594187db354d3ed4d6a43e8f7e6f4"
+    },
+    {
+      "path": "start.bat",
+      "bytes": 305,
+      "sha256": "b0863b97c7a99ebb30e6f5045ea5a7a6407cc6c6fe53bc5cc1f3fc902c4f0a16"
+    },
+    {
+      "path": "start.sh",
+      "bytes": 281,
+      "sha256": "715c39b7afdcd74bc11812ffa2561f3ae85abd15c224d259f47cb533e6926fe2"
+    },
+    {
+      "path": "tests/README.md",
+      "bytes": 971,
+      "sha256": "281c3ef7616a03b96cddf2a5f3ef872e96a458903ec453983ab5adf6402467b8"
+    },
+    {
+      "path": "tests/extended-tests.cjs",
+      "bytes": 8529,
+      "sha256": "4db51b3043e409a8f3b4edd0c8eafdbb505c1395b58524c7b0fe9eafb380ced3"
+    },
+    {
+      "path": "tests/final-smoke.cjs",
+      "bytes": 3672,
+      "sha256": "7da84d85e4c7c0fca6b689579414fee766c334797033478452025eb51abe9f81"
+    },
+    {
+      "path": "tests/harness.cjs",
+      "bytes": 2030,
+      "sha256": "1d3f5e67e2add889432a3029c4d7cc1ea70efcc4d506b761ef3d801cb2388bd2"
+    },
+    {
+      "path": "tests/runtime-tests.cjs",
+      "bytes": 13205,
+      "sha256": "1cb078119e745af9653dbb589d4a66d317021594e8bc3958ed8fc42c252fd894"
+    },
+    {
+      "path": "tools/check_project.py",
+      "bytes": 2481,
+      "sha256": "6b6db72ec6fed21b7b4fb6dd6585407c0b133b4df6991eb2882edec8fd71456b"
+    },
+    {
+      "path": "tools/compose_music.py",
+      "bytes": 4499,
+      "sha256": "13cbceb8a4aac5bc7a14033f0b4e89196274fb87ba70864cb5350fabfef993be"
+    },
+    {
+      "path": "tools/prepare_art.py",
+      "bytes": 5467,
+      "sha256": "a11d62097a70fc9f5812dc77b2c05f04aa9b32bc933e313d265193d6953d9be4"
+    },
+    {
+      "path": "tools/tileset_gen.html",
+      "bytes": 6413,
+      "sha256": "89520796051eeff82102f6fe2c075582a4c4997a2e01626a49aaff4b5531a29c"
+    }
+  ]
+}

@@ -1,0 +1,331 @@
+{
+  "date": "2026-10-27T23:02:59.324Z",
+  "checks": [
+    {
+      "name": "DOM menu visible",
+      "pass": true
+    },
+    {
+      "name": "UI stylesheet loaded",
+      "pass": true
+    },
+    {
+      "name": "40 functional boon definitions",
+      "pass": true
+    },
+    {
+      "name": "34 animation profiles",
+      "pass": true
+    },
+    {
+      "name": "domain has 12 usable stations",
+      "pass": true
+    },
+    {
+      "name": "five initial followers",
+      "pass": true
+    },
+    {
+      "name": "deity movement works",
+      "pass": true
+    },
+    {
+      "name": "cult construction spends resources",
+      "pass": true
+    },
+    {
+      "name": "job assignment persists",
+      "pass": true
+    },
+    {
+      "name": "one ritual per interval, renown granted",
+      "pass": true
+    },
+    {
+      "name": "costume purchase and equip",
+      "pass": true
+    },
+    {
+      "name": "war council direction",
+      "pass": true
+    },
+    {
+      "name": "Q takes stairs to Chertog",
+      "pass": true
+    },
+    {
+      "name": "hall has archive station",
+      "pass": true
+    },
+    {
+      "name": "Z returns to domain",
+      "pass": true
+    },
+    {
+      "name": "Z enters caves",
+      "pass": true
+    },
+    {
+      "name": "five interactive patrons",
+      "pass": true
+    },
+    {
+      "name": "followers produce assigned resources",
+      "pass": true
+    },
+    {
+      "name": "offering equips keepsake",
+      "pass": true
+    },
+    {
+      "name": "spy creates live actor",
+      "pass": true
+    },
+    {
+      "name": "spy capture grants scouting progress",
+      "pass": true
+    },
+    {
+      "name": "costume animation active in combat",
+      "pass": true
+    },
+    {
+      "name": "top direction changes attack damage",
+      "pass": true
+    },
+    {
+      "name": "allied wave spawns",
+      "pass": true
+    },
+    {
+      "name": "tower prioritizes allied soldier",
+      "pass": true
+    },
+    {
+      "name": "lane waits for tower after enemy waves",
+      "pass": true
+    },
+    {
+      "name": "siege rewards boon and gold",
+      "pass": true
+    },
+    {
+      "name": "rest heals and completes via E",
+      "pass": true
+    },
+    {
+      "name": "shop purchase changes inventory and money",
+      "pass": true
+    },
+    {
+      "name": "shop exit completes event",
+      "pass": true
+    },
+    {
+      "name": "jungle grants build reward",
+      "pass": true
+    },
+    {
+      "name": "HP retained across rooms",
+      "pass": true
+    },
+    {
+      "name": "Q cooldown retained across rooms",
+      "pass": true
+    },
+    {
+      "name": "boss offers heroic transformation",
+      "pass": true
+    },
+    {
+      "name": "hero-specific heroic selected",
+      "pass": true
+    },
+    {
+      "name": "biome transition retains build and rescues follower",
+      "pass": true
+    },
+    {
+      "name": "build panel visible",
+      "pass": true
+    },
+    {
+      "name": "modal freezes cooldown",
+      "pass": true
+    },
+    {
+      "name": "modal freezes movement",
+      "pass": true
+    },
+    {
+      "name": "Tab closes build without reopening",
+      "pass": true
+    },
+    {
+      "name": "poison and lightning can form one build",
+      "pass": true
+    },
+    {
+      "name": "hit applies poison and chain damage",
+      "pass": true
+    },
+    {
+      "name": "poison deals timed damage",
+      "pass": true
+    },
+    {
+      "name": "poison capped at five stacks",
+      "pass": true
+    },
+    {
+      "name": "duo requirements enforced",
+      "pass": true
+    },
+    {
+      "name": "upgrades preserve rarity, grow and stop at rank three",
+      "pass": true
+    },
+    {
+      "name": "attack core replacement removes old effect",
+      "pass": true
+    },
+    {
+      "name": "class affinity and deterministic stat rebuild",
+      "pass": true
+    },
+    {
+      "name": "cooldown boon changes defensive skill",
+      "pass": true
+    },
+    {
+      "name": "dash shield and duo invulnerability",
+      "pass": true
+    },
+    {
+      "name": "damage reflects through thorns",
+      "pass": true
+    },
+    {
+      "name": "warrior Q spends energy",
+      "pass": true
+    },
+    {
+      "name": "warrior Q has unique defensive effect",
+      "pass": true
+    },
+    {
+      "name": "warrior ultimate spends energy",
+      "pass": true
+    },
+    {
+      "name": "warrior cannot take another class heroic",
+      "pass": true
+    },
+    {
+      "name": "assassin Q spends energy",
+      "pass": true
+    },
+    {
+      "name": "assassin Q has unique defensive effect",
+      "pass": true
+    },
+    {
+      "name": "assassin ultimate spends energy",
+      "pass": true
+    },
+    {
+      "name": "assassin cannot take another class heroic",
+      "pass": true
+    },
+    {
+      "name": "archer Q spends energy",
+      "pass": true
+    },
+    {
+      "name": "archer Q has unique defensive effect",
+      "pass": true
+    },
+    {
+      "name": "archer ultimate spends energy",
+      "pass": true
+    },
+    {
+      "name": "archer cannot take another class heroic",
+      "pass": true
+    },
+    {
+      "name": "support Q spends energy",
+      "pass": true
+    },
+    {
+      "name": "support Q has unique defensive effect",
+      "pass": true
+    },
+    {
+      "name": "support ultimate spends energy",
+      "pass": true
+    },
+    {
+      "name": "support cannot take another class heroic",
+      "pass": true
+    },
+    {
+      "name": "mage Q spends energy",
+      "pass": true
+    },
+    {
+      "name": "mage Q has unique defensive effect",
+      "pass": true
+    },
+    {
+      "name": "mage ultimate spends energy",
+      "pass": true
+    },
+    {
+      "name": "mage cannot take another class heroic",
+      "pass": true
+    },
+    {
+      "name": "archer heroic pierces and multishot creates side arrows",
+      "pass": true
+    },
+    {
+      "name": "mage heroic adds splash",
+      "pass": true
+    },
+    {
+      "name": "support heroic emits healing waves",
+      "pass": true
+    },
+    {
+      "name": "three trial effects and heat sum",
+      "pass": true
+    },
+    {
+      "name": "trial raises incoming damage by twenty percent",
+      "pass": true
+    },
+    {
+      "name": "defeat banks shards once and returns to hub",
+      "pass": true
+    },
+    {
+      "name": "save survives page reload",
+      "pass": true
+    },
+    {
+      "name": "no missing runtime files",
+      "pass": true,
+      "data": []
+    },
+    {
+      "name": "no browser exceptions",
+      "pass": true,
+      "data": []
+    }
+  ],
+  "passed": 80,
+  "failed": 0,
+  "errors": [],
+  "missing": []
+}

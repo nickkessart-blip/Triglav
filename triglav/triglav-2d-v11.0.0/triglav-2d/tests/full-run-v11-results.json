@@ -1,0 +1,229 @@
+{
+  "date": "2026-10-27T23:03:23.072Z",
+  "passed": true,
+  "rooms": [
+    {
+      "region": "forest",
+      "index": 0,
+      "node": "lane",
+      "kind": "combat",
+      "cleared": true,
+      "kills": 7,
+      "boons": 3,
+      "shards": 7,
+      "priest": true
+    },
+    {
+      "region": "forest",
+      "index": 1,
+      "node": "rest",
+      "kind": "rest",
+      "cleared": true,
+      "kills": 0,
+      "boons": 4,
+      "shards": 11,
+      "priest": true
+    },
+    {
+      "region": "forest",
+      "index": 2,
+      "node": "event",
+      "kind": "event",
+      "cleared": true,
+      "kills": 0,
+      "boons": 4,
+      "shards": 19,
+      "priest": true
+    },
+    {
+      "region": "forest",
+      "index": 3,
+      "node": "jungle_safe",
+      "kind": "combat",
+      "cleared": true,
+      "kills": 5,
+      "boons": 4,
+      "shards": 29,
+      "priest": true
+    },
+    {
+      "region": "forest",
+      "index": 4,
+      "node": "boss",
+      "kind": "boss",
+      "cleared": true,
+      "kills": 3,
+      "boons": 5,
+      "shards": 29,
+      "priest": true
+    },
+    {
+      "region": "swamp",
+      "index": 0,
+      "node": "lane",
+      "kind": "combat",
+      "cleared": true,
+      "kills": 7,
+      "boons": 6,
+      "shards": 36,
+      "priest": true
+    },
+    {
+      "region": "swamp",
+      "index": 1,
+      "node": "lane",
+      "kind": "combat",
+      "cleared": true,
+      "kills": 7,
+      "boons": 6,
+      "shards": 43,
+      "priest": true
+    },
+    {
+      "region": "swamp",
+      "index": 2,
+      "node": "event",
+      "kind": "event",
+      "cleared": true,
+      "kills": 0,
+      "boons": 6,
+      "shards": 51,
+      "priest": true
+    },
+    {
+      "region": "swamp",
+      "index": 3,
+      "node": "jungle_danger",
+      "kind": "combat",
+      "cleared": true,
+      "kills": 8,
+      "boons": 6,
+      "shards": 65,
+      "priest": true
+    },
+    {
+      "region": "swamp",
+      "index": 4,
+      "node": "boss",
+      "kind": "boss",
+      "cleared": true,
+      "kills": 3,
+      "boons": 7,
+      "shards": 65,
+      "priest": true
+    },
+    {
+      "region": "stone",
+      "index": 0,
+      "node": "lane",
+      "kind": "combat",
+      "cleared": true,
+      "kills": 7,
+      "boons": 8,
+      "shards": 72,
+      "priest": true
+    },
+    {
+      "region": "stone",
+      "index": 1,
+      "node": "rest",
+      "kind": "rest",
+      "cleared": true,
+      "kills": 0,
+      "boons": 9,
+      "shards": 76,
+      "priest": true
+    },
+    {
+      "region": "stone",
+      "index": 2,
+      "node": "event",
+      "kind": "event",
+      "cleared": true,
+      "kills": 0,
+      "boons": 9,
+      "shards": 84,
+      "priest": true
+    },
+    {
+      "region": "stone",
+      "index": 3,
+      "node": "jungle_safe",
+      "kind": "combat",
+      "cleared": true,
+      "kills": 5,
+      "boons": 9,
+      "shards": 94,
+      "priest": true
+    },
+    {
+      "region": "stone",
+      "index": 4,
+      "node": "boss",
+      "kind": "boss",
+      "cleared": true,
+      "kills": 3,
+      "boons": 9,
+      "shards": 94,
+      "priest": true
+    },
+    {
+      "region": "ice",
+      "index": 0,
+      "node": "lane",
+      "kind": "combat",
+      "cleared": true,
+      "kills": 7,
+      "boons": 10,
+      "shards": 101,
+      "priest": true
+    },
+    {
+      "region": "ice",
+      "index": 1,
+      "node": "lane",
+      "kind": "combat",
+      "cleared": true,
+      "kills": 7,
+      "boons": 11,
+      "shards": 108,
+      "priest": true
+    },
+    {
+      "region": "ice",
+      "index": 2,
+      "node": "event",
+      "kind": "event",
+      "cleared": true,
+      "kills": 0,
+      "boons": 11,
+      "shards": 116,
+      "priest": true
+    },
+    {
+      "region": "ice",
+      "index": 3,
+      "node": "jungle_danger",
+      "kind": "combat",
+      "cleared": true,
+      "kills": 8,
+      "boons": 12,
+      "shards": 130,
+      "priest": true
+    },
+    {
+      "region": "ice",
+      "index": 4,
+      "node": "boss",
+      "kind": "boss",
+      "cleared": true,
+      "kills": 3,
+      "boons": 12,
+      "shards": 130,
+      "priest": true
+    }
+  ],
+  "bank": 130,
+  "errors": [],
+  "missing": []
+}

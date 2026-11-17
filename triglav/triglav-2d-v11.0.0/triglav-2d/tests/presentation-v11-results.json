@@ -1,0 +1,95 @@
+{
+  "date": "2026-10-27T23:04:05.293Z",
+  "checks": [
+    {
+      "name": "settings stays inside canvas",
+      "pass": true
+    },
+    {
+      "name": "master mute reaches audio mixer",
+      "pass": true
+    },
+    {
+      "name": "low power mode changes saved settings",
+      "pass": true
+    },
+    {
+      "name": "four cult buildings appear in world",
+      "pass": true
+    },
+    {
+      "name": "cult panel stays inside canvas",
+      "pass": true
+    },
+    {
+      "name": "production continues in cult management",
+      "pass": true
+    },
+    {
+      "name": "all lodge upgrades can be bought",
+      "pass": true
+    },
+    {
+      "name": "five-god panel scrolls within canvas",
+      "pass": true
+    },
+    {
+      "name": "five costumes can be unlocked and equipped",
+      "pass": true
+    },
+    {
+      "name": "costume panel stays inside canvas",
+      "pass": true
+    },
+    {
+      "name": "locked mage can enter training",
+      "pass": true
+    },
+    {
+      "name": "training loads equipped mage frames",
+      "pass": true
+    },
+    {
+      "name": "four boon cards stay inside canvas",
+      "pass": true
+    },
+    {
+      "name": "Russian subtitle fallback works",
+      "pass": true
+    },
+    {
+      "name": "bundled interface and announcer audio decode",
+      "pass": true
+    },
+    {
+      "name": "nine music files decode, loop and stay within three-buffer cache",
+      "pass": true
+    },
+    {
+      "name": "DOM scales with canvas at 960 by 540",
+      "pass": true
+    },
+    {
+      "name": "training finishes through new UI without meta reward",
+      "pass": true
+    },
+    {
+      "name": "v10 save migration retains progress and backs up old schema",
+      "pass": true
+    },
+    {
+      "name": "no browser exceptions",
+      "pass": true,
+      "data": []
+    },
+    {
+      "name": "no missing resources",
+      "pass": true,
+      "data": []
+    }
+  ],
+  "passed": 21,
+  "failed": 0,
+  "errors": [],
+  "missing": []
+}

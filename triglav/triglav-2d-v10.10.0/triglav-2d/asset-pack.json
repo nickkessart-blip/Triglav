@@ -1,0 +1,647 @@
+{
+  "default": {
+    "path": "assets/",
+    "files": [
+      {
+        "type": "image",
+        "key": "hero_warrior",
+        "url": "sprites/hero_warrior.png"
+      },
+      {
+        "type": "spritesheet",
+        "key": "hero_warrior_sheet",
+        "url": "sprites/hero_warrior_sheet.png",
+        "frameConfig": {
+          "frameWidth": 80,
+          "frameHeight": 80
+        }
+      },
+      {
+        "type": "image",
+        "key": "portrait_warrior",
+        "url": "sprites/portrait_warrior.png"
+      },
+      {
+        "type": "image",
+        "key": "hero_assassin",
+        "url": "sprites/hero_assassin.png"
+      },
+      {
+        "type": "spritesheet",
+        "key": "hero_assassin_sheet",
+        "url": "sprites/hero_assassin_sheet.png",
+        "frameConfig": {
+          "frameWidth": 80,
+          "frameHeight": 80
+        }
+      },
+      {
+        "type": "image",
+        "key": "portrait_assassin",
+        "url": "sprites/portrait_assassin.png"
+      },
+      {
+        "type": "image",
+        "key": "hero_archer",
+        "url": "sprites/hero_archer.png"
+      },
+      {
+        "type": "spritesheet",
+        "key": "hero_archer_sheet",
+        "url": "sprites/hero_archer_sheet.png",
+        "frameConfig": {
+          "frameWidth": 80,
+          "frameHeight": 80
+        }
+      },
+      {
+        "type": "image",
+        "key": "portrait_archer",
+        "url": "sprites/portrait_archer.png"
+      },
+      {
+        "type": "image",
+        "key": "hero_support",
+        "url": "sprites/hero_support.png"
+      },
+      {
+        "type": "spritesheet",
+        "key": "hero_support_sheet",
+        "url": "sprites/hero_support_sheet.png",
+        "frameConfig": {
+          "frameWidth": 80,
+          "frameHeight": 80
+        }
+      },
+      {
+        "type": "image",
+        "key": "portrait_support",
+        "url": "sprites/portrait_support.png"
+      },
+      {
+        "type": "image",
+        "key": "hero_mage",
+        "url": "sprites/hero_mage.png"
+      },
+      {
+        "type": "spritesheet",
+        "key": "hero_mage_sheet",
+        "url": "sprites/hero_mage_sheet.png",
+        "frameConfig": {
+          "frameWidth": 80,
+          "frameHeight": 80
+        }
+      },
+      {
+        "type": "image",
+        "key": "portrait_mage",
+        "url": "sprites/portrait_mage.png"
+      },
+      {
+        "type": "image",
+        "key": "enemy_grunt",
+        "url": "sprites/enemy_grunt.png"
+      },
+      {
+        "type": "spritesheet",
+        "key": "enemy_grunt_sheet",
+        "url": "sprites/enemy_grunt_sheet.png",
+        "frameConfig": {
+          "frameWidth": 72,
+          "frameHeight": 72
+        }
+      },
+      {
+        "type": "image",
+        "key": "enemy_grunt_forest",
+        "url": "sprites/enemy_grunt_forest.png"
+      },
+      {
+        "type": "image",
+        "key": "enemy_shooter",
+        "url": "sprites/enemy_shooter.png"
+      },
+      {
+        "type": "spritesheet",
+        "key": "enemy_shooter_sheet",
+        "url": "sprites/enemy_shooter_sheet.png",
+        "frameConfig": {
+          "frameWidth": 72,
+          "frameHeight": 72
+        }
+      },
+      {
+        "type": "image",
+        "key": "enemy_shooter_forest",
+        "url": "sprites/enemy_shooter_forest.png"
+      },
+      {
+        "type": "image",
+        "key": "enemy_charger",
+        "url": "sprites/enemy_charger.png"
+      },
+      {
+        "type": "spritesheet",
+        "key": "enemy_charger_sheet",
+        "url": "sprites/enemy_charger_sheet.png",
+        "frameConfig": {
+          "frameWidth": 72,
+          "frameHeight": 72
+        }
+      },
+      {
+        "type": "image",
+        "key": "enemy_charger_forest",
+        "url": "sprites/enemy_charger_forest.png"
+      },
+      {
+        "type": "image",
+        "key": "enemy_bomber",
+        "url": "sprites/enemy_bomber.png"
+      },
+      {
+        "type": "spritesheet",
+        "key": "enemy_bomber_sheet",
+        "url": "sprites/enemy_bomber_sheet.png",
+        "frameConfig": {
+          "frameWidth": 72,
+          "frameHeight": 72
+        }
+      },
+      {
+        "type": "image",
+        "key": "enemy_bomber_forest",
+        "url": "sprites/enemy_bomber_forest.png"
+      },
+      {
+        "type": "image",
+        "key": "enemy_grunt_swamp",
+        "url": "sprites/enemy_grunt_swamp.png"
+      },
+      {
+        "type": "spritesheet",
+        "key": "enemy_grunt_swamp_sheet",
+        "url": "sprites/enemy_grunt_swamp_sheet.png",
+        "frameConfig": {
+          "frameWidth": 72,
+          "frameHeight": 72
+        }
+      },
+      {
+        "type": "image",
+        "key": "enemy_shooter_swamp",
+        "url": "sprites/enemy_shooter_swamp.png"
+      },
+      {
+        "type": "spritesheet",
+        "key": "enemy_shooter_swamp_sheet",
+        "url": "sprites/enemy_shooter_swamp_sheet.png",
+        "frameConfig": {
+          "frameWidth": 72,
+          "frameHeight": 72
+        }
+      },
+      {
+        "type": "image",
+        "key": "enemy_charger_swamp",
+        "url": "sprites/enemy_charger_swamp.png"
+      },
+      {
+        "type": "spritesheet",
+        "key": "enemy_charger_swamp_sheet",
+        "url": "sprites/enemy_charger_swamp_sheet.png",
+        "frameConfig": {
+          "frameWidth": 72,
+          "frameHeight": 72
+        }
+      },
+      {
+        "type": "image",
+        "key": "enemy_bomber_swamp",
+        "url": "sprites/enemy_bomber_swamp.png"
+      },
+      {
+        "type": "spritesheet",
+        "key": "enemy_bomber_swamp_sheet",
+        "url": "sprites/enemy_bomber_swamp_sheet.png",
+        "frameConfig": {
+          "frameWidth": 72,
+          "frameHeight": 72
+        }
+      },
+      {
+        "type": "image",
+        "key": "enemy_grunt_stone",
+        "url": "sprites/enemy_grunt_stone.png"
+      },
+      {
+        "type": "spritesheet",
+        "key": "enemy_grunt_stone_sheet",
+        "url": "sprites/enemy_grunt_stone_sheet.png",
+        "frameConfig": {
+          "frameWidth": 72,
+          "frameHeight": 72
+        }
+      },
+      {
+        "type": "image",
+        "key": "enemy_shooter_stone",
+        "url": "sprites/enemy_shooter_stone.png"
+      },
+      {
+        "type": "spritesheet",
+        "key": "enemy_shooter_stone_sheet",
+        "url": "sprites/enemy_shooter_stone_sheet.png",
+        "frameConfig": {
+          "frameWidth": 72,
+          "frameHeight": 72
+        }
+      },
+      {
+        "type": "image",
+        "key": "enemy_charger_stone",
+        "url": "sprites/enemy_charger_stone.png"
+      },
+      {
+        "type": "spritesheet",
+        "key": "enemy_charger_stone_sheet",
+        "url": "sprites/enemy_charger_stone_sheet.png",
+        "frameConfig": {
+          "frameWidth": 72,
+          "frameHeight": 72
+        }
+      },
+      {
+        "type": "image",
+        "key": "enemy_bomber_stone",
+        "url": "sprites/enemy_bomber_stone.png"
+      },
+      {
+        "type": "spritesheet",
+        "key": "enemy_bomber_stone_sheet",
+        "url": "sprites/enemy_bomber_stone_sheet.png",
+        "frameConfig": {
+          "frameWidth": 72,
+          "frameHeight": 72
+        }
+      },
+      {
+        "type": "image",
+        "key": "enemy_grunt_ice",
+        "url": "sprites/enemy_grunt_ice.png"
+      },
+      {
+        "type": "spritesheet",
+        "key": "enemy_grunt_ice_sheet",
+        "url": "sprites/enemy_grunt_ice_sheet.png",
+        "frameConfig": {
+          "frameWidth": 72,
+          "frameHeight": 72
+        }
+      },
+      {
+        "type": "image",
+        "key": "enemy_shooter_ice",
+        "url": "sprites/enemy_shooter_ice.png"
+      },
+      {
+        "type": "spritesheet",
+        "key": "enemy_shooter_ice_sheet",
+        "url": "sprites/enemy_shooter_ice_sheet.png",
+        "frameConfig": {
+          "frameWidth": 72,
+          "frameHeight": 72
+        }
+      },
+      {
+        "type": "image",
+        "key": "enemy_charger_ice",
+        "url": "sprites/enemy_charger_ice.png"
+      },
+      {
+        "type": "spritesheet",
+        "key": "enemy_charger_ice_sheet",
+        "url": "sprites/enemy_charger_ice_sheet.png",
+        "frameConfig": {
+          "frameWidth": 72,
+          "frameHeight": 72
+        }
+      },
+      {
+        "type": "image",
+        "key": "enemy_bomber_ice",
+        "url": "sprites/enemy_bomber_ice.png"
+      },
+      {
+        "type": "spritesheet",
+        "key": "enemy_bomber_ice_sheet",
+        "url": "sprites/enemy_bomber_ice_sheet.png",
+        "frameConfig": {
+          "frameWidth": 72,
+          "frameHeight": 72
+        }
+      },
+      {
+        "type": "image",
+        "key": "enemy_boss_forest",
+        "url": "sprites/enemy_boss_forest.png"
+      },
+      {
+        "type": "spritesheet",
+        "key": "enemy_boss_forest_sheet",
+        "url": "sprites/enemy_boss_forest_sheet.png",
+        "frameConfig": {
+          "frameWidth": 128,
+          "frameHeight": 128
+        }
+      },
+      {
+        "type": "image",
+        "key": "enemy_boss_swamp",
+        "url": "sprites/enemy_boss_swamp.png"
+      },
+      {
+        "type": "spritesheet",
+        "key": "enemy_boss_swamp_sheet",
+        "url": "sprites/enemy_boss_swamp_sheet.png",
+        "frameConfig": {
+          "frameWidth": 128,
+          "frameHeight": 128
+        }
+      },
+      {
+        "type": "image",
+        "key": "enemy_boss_stone",
+        "url": "sprites/enemy_boss_stone.png"
+      },
+      {
+        "type": "spritesheet",
+        "key": "enemy_boss_stone_sheet",
+        "url": "sprites/enemy_boss_stone_sheet.png",
+        "frameConfig": {
+          "frameWidth": 128,
+          "frameHeight": 128
+        }
+      },
+      {
+        "type": "image",
+        "key": "enemy_boss_ice",
+        "url": "sprites/enemy_boss_ice.png"
+      },
+      {
+        "type": "spritesheet",
+        "key": "enemy_boss_ice_sheet",
+        "url": "sprites/enemy_boss_ice_sheet.png",
+        "frameConfig": {
+          "frameWidth": 128,
+          "frameHeight": 128
+        }
+      },
+      {
+        "type": "image",
+        "key": "enemy_boss",
+        "url": "sprites/enemy_boss.png"
+      },
+      {
+        "type": "image",
+        "key": "deco_tree",
+        "url": "sprites/deco_tree.png"
+      },
+      {
+        "type": "image",
+        "key": "deco_tree2",
+        "url": "sprites/deco_tree2.png"
+      },
+      {
+        "type": "image",
+        "key": "deco_bush",
+        "url": "sprites/deco_bush.png"
+      },
+      {
+        "type": "image",
+        "key": "deco_rock",
+        "url": "sprites/deco_rock.png"
+      },
+      {
+        "type": "image",
+        "key": "bld_portal",
+        "url": "sprites/bld_portal.png"
+      },
+      {
+        "type": "image",
+        "key": "bld_shrine",
+        "url": "sprites/bld_shrine.png"
+      },
+      {
+        "type": "image",
+        "key": "bld_forge",
+        "url": "sprites/bld_forge.png"
+      },
+      {
+        "type": "image",
+        "key": "bld_fountain",
+        "url": "sprites/bld_fountain.png"
+      },
+      {
+        "type": "image",
+        "key": "bld_throne",
+        "url": "sprites/bld_throne.png"
+      },
+      {
+        "type": "image",
+        "key": "bld_ossuary",
+        "url": "sprites/bld_ossuary.png"
+      },
+      {
+        "type": "image",
+        "key": "bld_tower",
+        "url": "sprites/bld_tower.png"
+      },
+      {
+        "type": "image",
+        "key": "bld_shop",
+        "url": "sprites/bld_shop.png"
+      },
+      {
+        "type": "image",
+        "key": "deco_campfire",
+        "url": "sprites/deco_campfire.png"
+      },
+      {
+        "type": "image",
+        "key": "room_barrel",
+        "url": "sprites/room_barrel.png"
+      },
+      {
+        "type": "image",
+        "key": "room_pillar",
+        "url": "sprites/room_pillar.png"
+      },
+      {
+        "type": "image",
+        "key": "reward_chest",
+        "url": "sprites/reward_chest.png"
+      },
+      {
+        "type": "image",
+        "key": "room_rock",
+        "url": "sprites/room_rock.png"
+      },
+      {
+        "type": "image",
+        "key": "room_gate",
+        "url": "sprites/room_gate.png"
+      },
+      {
+        "type": "image",
+        "key": "deco_hill",
+        "url": "sprites/deco_hill.png"
+      },
+      {
+        "type": "image",
+        "key": "god",
+        "url": "sprites/god.png"
+      },
+      {
+        "type": "image",
+        "key": "npc_merchant",
+        "url": "sprites/npc_merchant.png"
+      },
+      {
+        "type": "image",
+        "key": "npc_guard",
+        "url": "sprites/npc_guard.png"
+      },
+      {
+        "type": "image",
+        "key": "npc_child",
+        "url": "sprites/npc_child.png"
+      },
+      {
+        "type": "image",
+        "key": "spirit_perun",
+        "url": "sprites/spirit_perun.png"
+      },
+      {
+        "type": "image",
+        "key": "spirit_veles",
+        "url": "sprites/spirit_veles.png"
+      },
+      {
+        "type": "image",
+        "key": "spirit_morana",
+        "url": "sprites/spirit_morana.png"
+      },
+      {
+        "type": "image",
+        "key": "spirit_stribog",
+        "url": "sprites/spirit_stribog.png"
+      },
+      {
+        "type": "image",
+        "key": "spirit_lada",
+        "url": "sprites/spirit_lada.png"
+      },
+      {
+        "type": "image",
+        "key": "spy_shadow",
+        "url": "sprites/spy_shadow.png"
+      },
+      {
+        "type": "image",
+        "key": "dark_throne",
+        "url": "sprites/dark_throne.png"
+      },
+      {
+        "type": "image",
+        "key": "bld_altar",
+        "url": "sprites/bld_altar.png"
+      },
+      {
+        "type": "image",
+        "key": "room_wall",
+        "url": "sprites/room_wall.png"
+      },
+      {
+        "type": "image",
+        "key": "deco_cliff",
+        "url": "sprites/deco_cliff.png"
+      },
+      {
+        "type": "image",
+        "key": "ladder",
+        "url": "sprites/ladder.png"
+      },
+      {
+        "type": "image",
+        "key": "ladder_down",
+        "url": "sprites/ladder_down.png"
+      },
+      {
+        "type": "image",
+        "key": "camp_hunters",
+        "url": "sprites/camp_hunters.png"
+      },
+      {
+        "type": "image",
+        "key": "camp_alchemists",
+        "url": "sprites/camp_alchemists.png"
+      },
+      {
+        "type": "image",
+        "key": "camp_priests",
+        "url": "sprites/camp_priests.png"
+      },
+      {
+        "type": "image",
+        "key": "bld_training",
+        "url": "sprites/bld_training.png"
+      },
+      {
+        "type": "image",
+        "key": "deco_waterfall",
+        "url": "sprites/deco_waterfall.png"
+      },
+      {
+        "type": "image",
+        "key": "deco_ice_crystal",
+        "url": "sprites/deco_ice_crystal.png"
+      },
+      {
+        "type": "image",
+        "key": "deco_fern",
+        "url": "sprites/deco_fern.png"
+      },
+      {
+        "type": "image",
+        "key": "deco_dead_tree",
+        "url": "sprites/deco_dead_tree.png"
+      },
+      {
+        "type": "image",
+        "key": "deco_torch",
+        "url": "sprites/deco_torch.png"
+      },
+      {
+        "type": "image",
+        "key": "deco_bones",
+        "url": "sprites/deco_bones.png"
+      },
+      {
+        "type": "image",
+        "key": "deco_sign",
+        "url": "sprites/deco_sign.png"
+      },
+      {
+        "type": "image",
+        "key": "room_rune",
+        "url": "sprites/room_rune.png"
+      },
+      {
+        "type": "image",
+        "key": "menu_art",
+        "url": "ui/menu.jpg"
+      }
+    ]
+  }
+}

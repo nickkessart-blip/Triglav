@@ -1,0 +1,1244 @@
+{
+  "version": "v10.10.0",
+  "anims": {
+    "hero_warrior": {
+      "idle": {
+        "key": "hero_warrior_idle",
+        "texture": "hero_warrior_sheet",
+        "frames": [
+          0
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "walk": {
+        "key": "hero_warrior_walk",
+        "texture": "hero_warrior_sheet",
+        "frames": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "fps": 9,
+        "loop": true
+      },
+      "attack": {
+        "key": "hero_warrior_attack",
+        "texture": "hero_warrior_sheet",
+        "frames": [
+          2,
+          3
+        ],
+        "fps": 11,
+        "loop": false
+      },
+      "hit": {
+        "key": "hero_warrior_hit",
+        "texture": "hero_warrior_sheet",
+        "frames": [
+          3,
+          0
+        ],
+        "fps": 12,
+        "loop": false
+      }
+    },
+    "hero_assassin": {
+      "idle": {
+        "key": "hero_assassin_idle",
+        "texture": "hero_assassin_sheet",
+        "frames": [
+          0
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "walk": {
+        "key": "hero_assassin_walk",
+        "texture": "hero_assassin_sheet",
+        "frames": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "fps": 9,
+        "loop": true
+      },
+      "attack": {
+        "key": "hero_assassin_attack",
+        "texture": "hero_assassin_sheet",
+        "frames": [
+          2,
+          3
+        ],
+        "fps": 11,
+        "loop": false
+      },
+      "hit": {
+        "key": "hero_assassin_hit",
+        "texture": "hero_assassin_sheet",
+        "frames": [
+          3,
+          0
+        ],
+        "fps": 12,
+        "loop": false
+      }
+    },
+    "hero_archer": {
+      "idle": {
+        "key": "hero_archer_idle",
+        "texture": "hero_archer_sheet",
+        "frames": [
+          0
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "walk": {
+        "key": "hero_archer_walk",
+        "texture": "hero_archer_sheet",
+        "frames": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "fps": 9,
+        "loop": true
+      },
+      "attack": {
+        "key": "hero_archer_attack",
+        "texture": "hero_archer_sheet",
+        "frames": [
+          2,
+          3
+        ],
+        "fps": 11,
+        "loop": false
+      },
+      "hit": {
+        "key": "hero_archer_hit",
+        "texture": "hero_archer_sheet",
+        "frames": [
+          3,
+          0
+        ],
+        "fps": 12,
+        "loop": false
+      }
+    },
+    "hero_support": {
+      "idle": {
+        "key": "hero_support_idle",
+        "texture": "hero_support_sheet",
+        "frames": [
+          0
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "walk": {
+        "key": "hero_support_walk",
+        "texture": "hero_support_sheet",
+        "frames": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "fps": 9,
+        "loop": true
+      },
+      "attack": {
+        "key": "hero_support_attack",
+        "texture": "hero_support_sheet",
+        "frames": [
+          2,
+          3
+        ],
+        "fps": 11,
+        "loop": false
+      },
+      "hit": {
+        "key": "hero_support_hit",
+        "texture": "hero_support_sheet",
+        "frames": [
+          3,
+          0
+        ],
+        "fps": 12,
+        "loop": false
+      }
+    },
+    "hero_mage": {
+      "idle": {
+        "key": "hero_mage_idle",
+        "texture": "hero_mage_sheet",
+        "frames": [
+          0
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "walk": {
+        "key": "hero_mage_walk",
+        "texture": "hero_mage_sheet",
+        "frames": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "fps": 9,
+        "loop": true
+      },
+      "attack": {
+        "key": "hero_mage_attack",
+        "texture": "hero_mage_sheet",
+        "frames": [
+          2,
+          3
+        ],
+        "fps": 11,
+        "loop": false
+      },
+      "hit": {
+        "key": "hero_mage_hit",
+        "texture": "hero_mage_sheet",
+        "frames": [
+          3,
+          0
+        ],
+        "fps": 12,
+        "loop": false
+      }
+    },
+    "enemy_grunt": {
+      "idle": {
+        "key": "enemy_grunt_idle",
+        "texture": "enemy_grunt_sheet",
+        "frames": [
+          0
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "walk": {
+        "key": "enemy_grunt_walk",
+        "texture": "enemy_grunt_sheet",
+        "frames": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "fps": 9,
+        "loop": true
+      },
+      "attack": {
+        "key": "enemy_grunt_attack",
+        "texture": "enemy_grunt_sheet",
+        "frames": [
+          2,
+          3
+        ],
+        "fps": 11,
+        "loop": false
+      },
+      "hit": {
+        "key": "enemy_grunt_hit",
+        "texture": "enemy_grunt_sheet",
+        "frames": [
+          3,
+          0
+        ],
+        "fps": 12,
+        "loop": false
+      }
+    },
+    "enemy_grunt_forest": {
+      "idle": {
+        "key": "enemy_grunt_forest_idle",
+        "texture": "enemy_grunt_sheet",
+        "frames": [
+          0
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "walk": {
+        "key": "enemy_grunt_forest_walk",
+        "texture": "enemy_grunt_sheet",
+        "frames": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "fps": 9,
+        "loop": true
+      },
+      "attack": {
+        "key": "enemy_grunt_forest_attack",
+        "texture": "enemy_grunt_sheet",
+        "frames": [
+          2,
+          3
+        ],
+        "fps": 11,
+        "loop": false
+      },
+      "hit": {
+        "key": "enemy_grunt_forest_hit",
+        "texture": "enemy_grunt_sheet",
+        "frames": [
+          3,
+          0
+        ],
+        "fps": 12,
+        "loop": false
+      }
+    },
+    "enemy_grunt_swamp": {
+      "idle": {
+        "key": "enemy_grunt_swamp_idle",
+        "texture": "enemy_grunt_swamp_sheet",
+        "frames": [
+          0
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "walk": {
+        "key": "enemy_grunt_swamp_walk",
+        "texture": "enemy_grunt_swamp_sheet",
+        "frames": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "fps": 9,
+        "loop": true
+      },
+      "attack": {
+        "key": "enemy_grunt_swamp_attack",
+        "texture": "enemy_grunt_swamp_sheet",
+        "frames": [
+          2,
+          3
+        ],
+        "fps": 11,
+        "loop": false
+      },
+      "hit": {
+        "key": "enemy_grunt_swamp_hit",
+        "texture": "enemy_grunt_swamp_sheet",
+        "frames": [
+          3,
+          0
+        ],
+        "fps": 12,
+        "loop": false
+      }
+    },
+    "enemy_grunt_stone": {
+      "idle": {
+        "key": "enemy_grunt_stone_idle",
+        "texture": "enemy_grunt_stone_sheet",
+        "frames": [
+          0
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "walk": {
+        "key": "enemy_grunt_stone_walk",
+        "texture": "enemy_grunt_stone_sheet",
+        "frames": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "fps": 9,
+        "loop": true
+      },
+      "attack": {
+        "key": "enemy_grunt_stone_attack",
+        "texture": "enemy_grunt_stone_sheet",
+        "frames": [
+          2,
+          3
+        ],
+        "fps": 11,
+        "loop": false
+      },
+      "hit": {
+        "key": "enemy_grunt_stone_hit",
+        "texture": "enemy_grunt_stone_sheet",
+        "frames": [
+          3,
+          0
+        ],
+        "fps": 12,
+        "loop": false
+      }
+    },
+    "enemy_grunt_ice": {
+      "idle": {
+        "key": "enemy_grunt_ice_idle",
+        "texture": "enemy_grunt_ice_sheet",
+        "frames": [
+          0
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "walk": {
+        "key": "enemy_grunt_ice_walk",
+        "texture": "enemy_grunt_ice_sheet",
+        "frames": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "fps": 9,
+        "loop": true
+      },
+      "attack": {
+        "key": "enemy_grunt_ice_attack",
+        "texture": "enemy_grunt_ice_sheet",
+        "frames": [
+          2,
+          3
+        ],
+        "fps": 11,
+        "loop": false
+      },
+      "hit": {
+        "key": "enemy_grunt_ice_hit",
+        "texture": "enemy_grunt_ice_sheet",
+        "frames": [
+          3,
+          0
+        ],
+        "fps": 12,
+        "loop": false
+      }
+    },
+    "enemy_shooter": {
+      "idle": {
+        "key": "enemy_shooter_idle",
+        "texture": "enemy_shooter_sheet",
+        "frames": [
+          0
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "walk": {
+        "key": "enemy_shooter_walk",
+        "texture": "enemy_shooter_sheet",
+        "frames": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "fps": 9,
+        "loop": true
+      },
+      "attack": {
+        "key": "enemy_shooter_attack",
+        "texture": "enemy_shooter_sheet",
+        "frames": [
+          2,
+          3
+        ],
+        "fps": 11,
+        "loop": false
+      },
+      "hit": {
+        "key": "enemy_shooter_hit",
+        "texture": "enemy_shooter_sheet",
+        "frames": [
+          3,
+          0
+        ],
+        "fps": 12,
+        "loop": false
+      }
+    },
+    "enemy_shooter_forest": {
+      "idle": {
+        "key": "enemy_shooter_forest_idle",
+        "texture": "enemy_shooter_sheet",
+        "frames": [
+          0
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "walk": {
+        "key": "enemy_shooter_forest_walk",
+        "texture": "enemy_shooter_sheet",
+        "frames": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "fps": 9,
+        "loop": true
+      },
+      "attack": {
+        "key": "enemy_shooter_forest_attack",
+        "texture": "enemy_shooter_sheet",
+        "frames": [
+          2,
+          3
+        ],
+        "fps": 11,
+        "loop": false
+      },
+      "hit": {
+        "key": "enemy_shooter_forest_hit",
+        "texture": "enemy_shooter_sheet",
+        "frames": [
+          3,
+          0
+        ],
+        "fps": 12,
+        "loop": false
+      }
+    },
+    "enemy_shooter_swamp": {
+      "idle": {
+        "key": "enemy_shooter_swamp_idle",
+        "texture": "enemy_shooter_swamp_sheet",
+        "frames": [
+          0
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "walk": {
+        "key": "enemy_shooter_swamp_walk",
+        "texture": "enemy_shooter_swamp_sheet",
+        "frames": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "fps": 9,
+        "loop": true
+      },
+      "attack": {
+        "key": "enemy_shooter_swamp_attack",
+        "texture": "enemy_shooter_swamp_sheet",
+        "frames": [
+          2,
+          3
+        ],
+        "fps": 11,
+        "loop": false
+      },
+      "hit": {
+        "key": "enemy_shooter_swamp_hit",
+        "texture": "enemy_shooter_swamp_sheet",
+        "frames": [
+          3,
+          0
+        ],
+        "fps": 12,
+        "loop": false
+      }
+    },
+    "enemy_shooter_stone": {
+      "idle": {
+        "key": "enemy_shooter_stone_idle",
+        "texture": "enemy_shooter_stone_sheet",
+        "frames": [
+          0
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "walk": {
+        "key": "enemy_shooter_stone_walk",
+        "texture": "enemy_shooter_stone_sheet",
+        "frames": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "fps": 9,
+        "loop": true
+      },
+      "attack": {
+        "key": "enemy_shooter_stone_attack",
+        "texture": "enemy_shooter_stone_sheet",
+        "frames": [
+          2,
+          3
+        ],
+        "fps": 11,
+        "loop": false
+      },
+      "hit": {
+        "key": "enemy_shooter_stone_hit",
+        "texture": "enemy_shooter_stone_sheet",
+        "frames": [
+          3,
+          0
+        ],
+        "fps": 12,
+        "loop": false
+      }
+    },
+    "enemy_shooter_ice": {
+      "idle": {
+        "key": "enemy_shooter_ice_idle",
+        "texture": "enemy_shooter_ice_sheet",
+        "frames": [
+          0
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "walk": {
+        "key": "enemy_shooter_ice_walk",
+        "texture": "enemy_shooter_ice_sheet",
+        "frames": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "fps": 9,
+        "loop": true
+      },
+      "attack": {
+        "key": "enemy_shooter_ice_attack",
+        "texture": "enemy_shooter_ice_sheet",
+        "frames": [
+          2,
+          3
+        ],
+        "fps": 11,
+        "loop": false
+      },
+      "hit": {
+        "key": "enemy_shooter_ice_hit",
+        "texture": "enemy_shooter_ice_sheet",
+        "frames": [
+          3,
+          0
+        ],
+        "fps": 12,
+        "loop": false
+      }
+    },
+    "enemy_charger": {
+      "idle": {
+        "key": "enemy_charger_idle",
+        "texture": "enemy_charger_sheet",
+        "frames": [
+          0
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "walk": {
+        "key": "enemy_charger_walk",
+        "texture": "enemy_charger_sheet",
+        "frames": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "fps": 9,
+        "loop": true
+      },
+      "attack": {
+        "key": "enemy_charger_attack",
+        "texture": "enemy_charger_sheet",
+        "frames": [
+          2,
+          3
+        ],
+        "fps": 11,
+        "loop": false
+      },
+      "hit": {
+        "key": "enemy_charger_hit",
+        "texture": "enemy_charger_sheet",
+        "frames": [
+          3,
+          0
+        ],
+        "fps": 12,
+        "loop": false
+      }
+    },
+    "enemy_charger_forest": {
+      "idle": {
+        "key": "enemy_charger_forest_idle",
+        "texture": "enemy_charger_sheet",
+        "frames": [
+          0
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "walk": {
+        "key": "enemy_charger_forest_walk",
+        "texture": "enemy_charger_sheet",
+        "frames": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "fps": 9,
+        "loop": true
+      },
+      "attack": {
+        "key": "enemy_charger_forest_attack",
+        "texture": "enemy_charger_sheet",
+        "frames": [
+          2,
+          3
+        ],
+        "fps": 11,
+        "loop": false
+      },
+      "hit": {
+        "key": "enemy_charger_forest_hit",
+        "texture": "enemy_charger_sheet",
+        "frames": [
+          3,
+          0
+        ],
+        "fps": 12,
+        "loop": false
+      }
+    },
+    "enemy_charger_swamp": {
+      "idle": {
+        "key": "enemy_charger_swamp_idle",
+        "texture": "enemy_charger_swamp_sheet",
+        "frames": [
+          0
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "walk": {
+        "key": "enemy_charger_swamp_walk",
+        "texture": "enemy_charger_swamp_sheet",
+        "frames": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "fps": 9,
+        "loop": true
+      },
+      "attack": {
+        "key": "enemy_charger_swamp_attack",
+        "texture": "enemy_charger_swamp_sheet",
+        "frames": [
+          2,
+          3
+        ],
+        "fps": 11,
+        "loop": false
+      },
+      "hit": {
+        "key": "enemy_charger_swamp_hit",
+        "texture": "enemy_charger_swamp_sheet",
+        "frames": [
+          3,
+          0
+        ],
+        "fps": 12,
+        "loop": false
+      }
+    },
+    "enemy_charger_stone": {
+      "idle": {
+        "key": "enemy_charger_stone_idle",
+        "texture": "enemy_charger_stone_sheet",
+        "frames": [
+          0
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "walk": {
+        "key": "enemy_charger_stone_walk",
+        "texture": "enemy_charger_stone_sheet",
+        "frames": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "fps": 9,
+        "loop": true
+      },
+      "attack": {
+        "key": "enemy_charger_stone_attack",
+        "texture": "enemy_charger_stone_sheet",
+        "frames": [
+          2,
+          3
+        ],
+        "fps": 11,
+        "loop": false
+      },
+      "hit": {
+        "key": "enemy_charger_stone_hit",
+        "texture": "enemy_charger_stone_sheet",
+        "frames": [
+          3,
+          0
+        ],
+        "fps": 12,
+        "loop": false
+      }
+    },
+    "enemy_charger_ice": {
+      "idle": {
+        "key": "enemy_charger_ice_idle",
+        "texture": "enemy_charger_ice_sheet",
+        "frames": [
+          0
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "walk": {
+        "key": "enemy_charger_ice_walk",
+        "texture": "enemy_charger_ice_sheet",
+        "frames": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "fps": 9,
+        "loop": true
+      },
+      "attack": {
+        "key": "enemy_charger_ice_attack",
+        "texture": "enemy_charger_ice_sheet",
+        "frames": [
+          2,
+          3
+        ],
+        "fps": 11,
+        "loop": false
+      },
+      "hit": {
+        "key": "enemy_charger_ice_hit",
+        "texture": "enemy_charger_ice_sheet",
+        "frames": [
+          3,
+          0
+        ],
+        "fps": 12,
+        "loop": false
+      }
+    },
+    "enemy_bomber": {
+      "idle": {
+        "key": "enemy_bomber_idle",
+        "texture": "enemy_bomber_sheet",
+        "frames": [
+          0
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "walk": {
+        "key": "enemy_bomber_walk",
+        "texture": "enemy_bomber_sheet",
+        "frames": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "fps": 9,
+        "loop": true
+      },
+      "attack": {
+        "key": "enemy_bomber_attack",
+        "texture": "enemy_bomber_sheet",
+        "frames": [
+          2,
+          3
+        ],
+        "fps": 11,
+        "loop": false
+      },
+      "hit": {
+        "key": "enemy_bomber_hit",
+        "texture": "enemy_bomber_sheet",
+        "frames": [
+          3,
+          0
+        ],
+        "fps": 12,
+        "loop": false
+      }
+    },
+    "enemy_bomber_forest": {
+      "idle": {
+        "key": "enemy_bomber_forest_idle",
+        "texture": "enemy_bomber_sheet",
+        "frames": [
+          0
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "walk": {
+        "key": "enemy_bomber_forest_walk",
+        "texture": "enemy_bomber_sheet",
+        "frames": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "fps": 9,
+        "loop": true
+      },
+      "attack": {
+        "key": "enemy_bomber_forest_attack",
+        "texture": "enemy_bomber_sheet",
+        "frames": [
+          2,
+          3
+        ],
+        "fps": 11,
+        "loop": false
+      },
+      "hit": {
+        "key": "enemy_bomber_forest_hit",
+        "texture": "enemy_bomber_sheet",
+        "frames": [
+          3,
+          0
+        ],
+        "fps": 12,
+        "loop": false
+      }
+    },
+    "enemy_bomber_swamp": {
+      "idle": {
+        "key": "enemy_bomber_swamp_idle",
+        "texture": "enemy_bomber_swamp_sheet",
+        "frames": [
+          0
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "walk": {
+        "key": "enemy_bomber_swamp_walk",
+        "texture": "enemy_bomber_swamp_sheet",
+        "frames": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "fps": 9,
+        "loop": true
+      },
+      "attack": {
+        "key": "enemy_bomber_swamp_attack",
+        "texture": "enemy_bomber_swamp_sheet",
+        "frames": [
+          2,
+          3
+        ],
+        "fps": 11,
+        "loop": false
+      },
+      "hit": {
+        "key": "enemy_bomber_swamp_hit",
+        "texture": "enemy_bomber_swamp_sheet",
+        "frames": [
+          3,
+          0
+        ],
+        "fps": 12,
+        "loop": false
+      }
+    },
+    "enemy_bomber_stone": {
+      "idle": {
+        "key": "enemy_bomber_stone_idle",
+        "texture": "enemy_bomber_stone_sheet",
+        "frames": [
+          0
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "walk": {
+        "key": "enemy_bomber_stone_walk",
+        "texture": "enemy_bomber_stone_sheet",
+        "frames": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "fps": 9,
+        "loop": true
+      },
+      "attack": {
+        "key": "enemy_bomber_stone_attack",
+        "texture": "enemy_bomber_stone_sheet",
+        "frames": [
+          2,
+          3
+        ],
+        "fps": 11,
+        "loop": false
+      },
+      "hit": {
+        "key": "enemy_bomber_stone_hit",
+        "texture": "enemy_bomber_stone_sheet",
+        "frames": [
+          3,
+          0
+        ],
+        "fps": 12,
+        "loop": false
+      }
+    },
+    "enemy_bomber_ice": {
+      "idle": {
+        "key": "enemy_bomber_ice_idle",
+        "texture": "enemy_bomber_ice_sheet",
+        "frames": [
+          0
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "walk": {
+        "key": "enemy_bomber_ice_walk",
+        "texture": "enemy_bomber_ice_sheet",
+        "frames": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "fps": 9,
+        "loop": true
+      },
+      "attack": {
+        "key": "enemy_bomber_ice_attack",
+        "texture": "enemy_bomber_ice_sheet",
+        "frames": [
+          2,
+          3
+        ],
+        "fps": 11,
+        "loop": false
+      },
+      "hit": {
+        "key": "enemy_bomber_ice_hit",
+        "texture": "enemy_bomber_ice_sheet",
+        "frames": [
+          3,
+          0
+        ],
+        "fps": 12,
+        "loop": false
+      }
+    },
+    "enemy_boss_forest": {
+      "idle": {
+        "key": "enemy_boss_forest_idle",
+        "texture": "enemy_boss_forest_sheet",
+        "frames": [
+          0
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "walk": {
+        "key": "enemy_boss_forest_walk",
+        "texture": "enemy_boss_forest_sheet",
+        "frames": [
+          0,
+          1
+        ],
+        "fps": 6,
+        "loop": true
+      },
+      "attack": {
+        "key": "enemy_boss_forest_attack",
+        "texture": "enemy_boss_forest_sheet",
+        "frames": [
+          1,
+          0
+        ],
+        "fps": 7,
+        "loop": false
+      },
+      "hit": {
+        "key": "enemy_boss_forest_hit",
+        "texture": "enemy_boss_forest_sheet",
+        "frames": [
+          1,
+          0
+        ],
+        "fps": 12,
+        "loop": false
+      }
+    },
+    "enemy_boss_swamp": {
+      "idle": {
+        "key": "enemy_boss_swamp_idle",
+        "texture": "enemy_boss_swamp_sheet",
+        "frames": [
+          0
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "walk": {
+        "key": "enemy_boss_swamp_walk",
+        "texture": "enemy_boss_swamp_sheet",
+        "frames": [
+          0,
+          1
+        ],
+        "fps": 6,
+        "loop": true
+      },
+      "attack": {
+        "key": "enemy_boss_swamp_attack",
+        "texture": "enemy_boss_swamp_sheet",
+        "frames": [
+          1,
+          0
+        ],
+        "fps": 7,
+        "loop": false
+      },
+      "hit": {
+        "key": "enemy_boss_swamp_hit",
+        "texture": "enemy_boss_swamp_sheet",
+        "frames": [
+          1,
+          0
+        ],
+        "fps": 12,
+        "loop": false
+      }
+    },
+    "enemy_boss_stone": {
+      "idle": {
+        "key": "enemy_boss_stone_idle",
+        "texture": "enemy_boss_stone_sheet",
+        "frames": [
+          0
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "walk": {
+        "key": "enemy_boss_stone_walk",
+        "texture": "enemy_boss_stone_sheet",
+        "frames": [
+          0,
+          1
+        ],
+        "fps": 6,
+        "loop": true
+      },
+      "attack": {
+        "key": "enemy_boss_stone_attack",
+        "texture": "enemy_boss_stone_sheet",
+        "frames": [
+          1,
+          0
+        ],
+        "fps": 7,
+        "loop": false
+      },
+      "hit": {
+        "key": "enemy_boss_stone_hit",
+        "texture": "enemy_boss_stone_sheet",
+        "frames": [
+          1,
+          0
+        ],
+        "fps": 12,
+        "loop": false
+      }
+    },
+    "enemy_boss_ice": {
+      "idle": {
+        "key": "enemy_boss_ice_idle",
+        "texture": "enemy_boss_ice_sheet",
+        "frames": [
+          0
+        ],
+        "fps": 5,
+        "loop": true
+      },
+      "walk": {
+        "key": "enemy_boss_ice_walk",
+        "texture": "enemy_boss_ice_sheet",
+        "frames": [
+          0,
+          1
+        ],
+        "fps": 6,
+        "loop": true
+      },
+      "attack": {
+        "key": "enemy_boss_ice_attack",
+        "texture": "enemy_boss_ice_sheet",
+        "frames": [
+          1,
+          0
+        ],
+        "fps": 7,
+        "loop": false
+      },
+      "hit": {
+        "key": "enemy_boss_ice_hit",
+        "texture": "enemy_boss_ice_sheet",
+        "frames": [
+          1,
+          0
+        ],
+        "fps": 12,
+        "loop": false
+      }
+    }
+  }
+}

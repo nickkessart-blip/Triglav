@@ -1,0 +1,80 @@
+{
+  "type": "map",
+  "version": "1.10",
+  "tiledversion": "1.10.2",
+  "orientation": "orthogonal",
+  "renderorder": "right-down",
+  "infinite": false,
+  "width": 27,
+  "height": 27,
+  "tilewidth": 32,
+  "tileheight": 32,
+  "nextlayerid": 3,
+  "nextobjectid": 100,
+  "compressionlevel": -1,
+  "tilesets": [ { "firstgid": 1, "source": "../tilesets/triglav.tsx" } ],
+  "properties": [
+    { "name": "roomId", "type": "string", "value": "boss" },
+    { "name": "sizeN", "type": "int", "value": 13 },
+    { "name": "roomKind", "type": "string", "value": "boss" },
+    { "name": "killGoal", "type": "int", "value": 1 },
+    { "name": "bg", "type": "string", "value": "#120810" },
+    { "name": "floorA", "type": "string", "value": "tile_arena_boss_a" },
+    { "name": "floorB", "type": "string", "value": "tile_arena_boss_b" }
+  ],
+  "layers": [
+    {
+      "id": 1,
+      "name": "05_OBJECTS_MAIN",
+      "type": "objectgroup",
+      "visible": true, "opacity": 1, "x": 0, "y": 0, "draworder": "topdown",
+      "objects": [
+        { "id": 1, "name": "pillar_1", "type": "TriglavObstacle", "gid": 1, "x": 261, "y": 296, "width": 96, "height": 96, "visible": true,
+          "properties": [ { "name": "obstacleType", "type": "string", "value": "pillar" }, { "name": "radius", "type": "float", "value": 0.72 } ] },
+        { "id": 2, "name": "pillar_2", "type": "TriglavObstacle", "gid": 1, "x": 581, "y": 296, "width": 96, "height": 96, "visible": true,
+          "properties": [ { "name": "obstacleType", "type": "string", "value": "pillar" }, { "name": "radius", "type": "float", "value": 0.72 } ] },
+        { "id": 3, "name": "pillar_3", "type": "TriglavObstacle", "gid": 1, "x": 261, "y": 552, "width": 96, "height": 96, "visible": true,
+          "properties": [ { "name": "obstacleType", "type": "string", "value": "pillar" }, { "name": "radius", "type": "float", "value": 0.72 } ] },
+        { "id": 4, "name": "pillar_4", "type": "TriglavObstacle", "gid": 1, "x": 581, "y": 552, "width": 96, "height": 96, "visible": true,
+          "properties": [ { "name": "obstacleType", "type": "string", "value": "pillar" }, { "name": "radius", "type": "float", "value": 0.72 } ] },
+        { "id": 5, "name": "rock_1", "type": "TriglavObstacle", "gid": 3, "x": 358, "y": 392, "width": 96, "height": 96, "visible": true,
+          "properties": [ { "name": "obstacleType", "type": "string", "value": "rock" }, { "name": "radius", "type": "float", "value": 0.62 } ] },
+        { "id": 6, "name": "rock_2", "type": "TriglavObstacle", "gid": 3, "x": 486, "y": 392, "width": 96, "height": 96, "visible": true,
+          "properties": [ { "name": "obstacleType", "type": "string", "value": "rock" }, { "name": "radius", "type": "float", "value": 0.62 } ] },
+        { "id": 7, "name": "barrel_1", "type": "TriglavObstacle", "gid": 2, "x": 358, "y": 520, "width": 96, "height": 96, "visible": true,
+          "properties": [ { "name": "obstacleType", "type": "string", "value": "barrel" }, { "name": "radius", "type": "float", "value": 0.5 } ] },
+        { "id": 8, "name": "barrel_2", "type": "TriglavObstacle", "gid": 2, "x": 486, "y": 552, "width": 96, "height": 96, "visible": true,
+          "properties": [ { "name": "obstacleType", "type": "string", "value": "barrel" }, { "name": "radius", "type": "float", "value": 0.5 } ] },
+        { "id": 9, "name": "rock_3", "type": "TriglavObstacle", "gid": 3, "x": 422, "y": 296, "width": 96, "height": 96, "visible": true,
+          "properties": [ { "name": "obstacleType", "type": "string", "value": "rock" }, { "name": "radius", "type": "float", "value": 0.62 } ] },
+        { "id": 10, "name": "rock_4", "type": "TriglavObstacle", "gid": 3, "x": 422, "y": 584, "width": 96, "height": 96, "visible": true,
+          "properties": [ { "name": "obstacleType", "type": "string", "value": "rock" }, { "name": "radius", "type": "float", "value": 0.62 } ] }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "07_SPAWNS",
+      "type": "objectgroup",
+      "visible": true, "opacity": 1, "x": 0, "y": 0, "draworder": "topdown",
+      "objects": [
+        { "id": 20, "name": "boss_mara", "type": "TriglavSpawn", "x": 512, "y": 480, "width": 0, "height": 0, "visible": true,
+          "properties": [ { "name": "spawnType", "type": "string", "value": "enemy" }, { "name": "enemyId", "type": "string", "value": "boss" } ] },
+        { "id": 21, "name": "grunt_1", "type": "TriglavSpawn", "x": 320, "y": 416, "width": 0, "height": 0, "visible": true,
+          "properties": [ { "name": "spawnType", "type": "string", "value": "enemy" }, { "name": "enemyId", "type": "string", "value": "grunt" } ] },
+        { "id": 22, "name": "shooter_1", "type": "TriglavSpawn", "x": 288, "y": 448, "width": 0, "height": 0, "visible": true,
+          "properties": [ { "name": "spawnType", "type": "string", "value": "enemy" }, { "name": "enemyId", "type": "string", "value": "shooter" } ] },
+
+        { "id": 40, "name": "player_default", "type": "TriglavSpawn", "x": 416, "y": 416, "width": 0, "height": 0, "visible": true,
+          "properties": [ { "name": "spawnType", "type": "string", "value": "player" }, { "name": "entrySide", "type": "string", "value": "default" } ] },
+        { "id": 41, "name": "player_top", "type": "TriglavSpawn", "x": 416, "y": 96, "width": 0, "height": 0, "visible": true,
+          "properties": [ { "name": "spawnType", "type": "string", "value": "player" }, { "name": "entrySide", "type": "string", "value": "top" } ] },
+        { "id": 42, "name": "player_bottom", "type": "TriglavSpawn", "x": 416, "y": 736, "width": 0, "height": 0, "visible": true,
+          "properties": [ { "name": "spawnType", "type": "string", "value": "player" }, { "name": "entrySide", "type": "string", "value": "bottom" } ] },
+        { "id": 43, "name": "player_left", "type": "TriglavSpawn", "x": 96, "y": 416, "width": 0, "height": 0, "visible": true,
+          "properties": [ { "name": "spawnType", "type": "string", "value": "player" }, { "name": "entrySide", "type": "string", "value": "left" } ] },
+        { "id": 44, "name": "player_right", "type": "TriglavSpawn", "x": 736, "y": 416, "width": 0, "height": 0, "visible": true,
+          "properties": [ { "name": "spawnType", "type": "string", "value": "player" }, { "name": "entrySide", "type": "string", "value": "right" } ] }
+      ]
+    }
+  ]
+}

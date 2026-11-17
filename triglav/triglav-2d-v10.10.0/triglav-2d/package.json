@@ -1,0 +1,12 @@
+{
+  "name": "triglav-shards-of-the-world",
+  "version": "10.10.0",
+  "private": true,
+  "description": "Optional development tests; the game runs with start.bat / start.sh without npm.",
+  "scripts": {
+    "test": "node tests/runtime-tests.cjs && node tests/extended-tests.cjs && node tests/final-smoke.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}

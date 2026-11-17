@@ -1,0 +1,16 @@
+{
+  "_docs": {
+    "how_to_use": "Это манифест анимаций TRIGLAV. Если файл пустой или отсутствует — все спрайты используют процедурные заглушки, игра работает как обычно.",
+    "step_1": "Сгенерируй PNG-спрайт-лист (все кадры горизонтально). Например hero_warrior_walk.png = 6 кадров по 64×64 (=384×64).",
+    "step_2": "Положи PNG в assets/sprites/.",
+    "step_3": "Добавь запись в asset-pack.json: { \"type\": \"spritesheet\", \"key\": \"hero_warrior_walk\", \"url\": \"sprites/hero_warrior_walk.png\", \"frameConfig\": { \"frameWidth\": 64, \"frameHeight\": 64 } }",
+    "step_4": "Добавь запись сюда, в блок anims. Ключ верхнего уровня = базовое имя спрайта (hero_warrior). Внутри — idle/walk/attack/hit/death.",
+    "anim_format": "{ \"key\": \"<ключ из asset-pack>\", \"fps\": <число>, \"loop\": <true|false> }",
+    "note_frames": "Количество кадров вычисляется автоматически из размера PNG ÷ ширину кадра. Указывать не нужно.",
+    "names": "Стандартные имена анимаций: idle, walk, attack, hit, death.",
+    "if_missing": "Если анимации нет — персонаж рисуется как статичная Image. Игра не ломается."
+  },
+  "anims": {
+
+  }
+}

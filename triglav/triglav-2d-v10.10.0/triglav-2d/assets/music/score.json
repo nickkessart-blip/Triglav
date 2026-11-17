@@ -1,0 +1,66 @@
+[
+  {
+    "track": "title",
+    "bpm": 72,
+    "bars": 16,
+    "duration": 53.333,
+    "rootMidi": 50,
+    "method": "Original deterministic additive synthesis; no external samples"
+  },
+  {
+    "track": "hub",
+    "bpm": 76,
+    "bars": 16,
+    "duration": 50.526,
+    "rootMidi": 50,
+    "method": "Original deterministic additive synthesis; no external samples"
+  },
+  {
+    "track": "caves",
+    "bpm": 60,
+    "bars": 16,
+    "duration": 64.0,
+    "rootMidi": 50,
+    "method": "Original deterministic additive synthesis; no external samples"
+  },
+  {
+    "track": "arena_forest",
+    "bpm": 104,
+    "bars": 16,
+    "duration": 36.923,
+    "rootMidi": 50,
+    "method": "Original deterministic additive synthesis; no external samples"
+  },
+  {
+    "track": "arena_swamp",
+    "bpm": 84,
+    "bars": 16,
+    "duration": 45.714,
+    "rootMidi": 48,
+    "method": "Original deterministic additive synthesis; no external samples"
+  },
+  {
+    "track": "arena_stone",
+    "bpm": 96,
+    "bars": 16,
+    "duration": 40.0,
+    "rootMidi": 46,
+    "method": "Original deterministic additive synthesis; no external samples"
+  },
+  {
+    "track": "arena_ice",
+    "bpm": 112,
+    "bars": 16,
+    "duration": 34.286,
+    "rootMidi": 53,
+    "method": "Original deterministic additive synthesis; no external samples"
+  },
+  {
+    "track": "boss",
+    "bpm": 128,
+    "bars": 16,
+    "duration": 30.0,
+    "rootMidi": 50,
+    "method": "Original deterministic additive synthesis; no external samples"
+  }
+]

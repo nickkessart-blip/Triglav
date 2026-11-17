@@ -1,0 +1,93 @@
+allow pasting
+GAME.renderer.type   // 1 = Canvas (плохо), 2 = WebGL (хорошо)
+GAME.renderer.gl?.getParameter(GAME.renderer.gl.RENDERER)  
+  // 37445 = обычный GPU, 37446 = SwiftShader (софтверный рендер)
+GAME.loop.actualFps   // текущий FPS
+34.16973256015767
+GAME.loop.actualFps
+26.472484392151635
+GAME.renderer.type
+2
+GAME.renderer.gl?.getParameter(GAME.renderer.gl.RENDERER)
+'WebKit WebGL'
+
+игра выглядит очень размыто в полноэкранном режиме. я поменял монитор и теперь игра очень не красивая. она не подстраивается под монитоор
+ 
+
+
+иногда игра в моменте крашится Uncaught TypeError: p.o.setTexture is not a function
+    at ArenaScene.spawnProjectile (roomManager.js?v=10.7.0:1240:17)
+    at ArenaScene.enemyAI (roomManager.js?v=10.7.0:1360:26)
+    at arena.js?v=10.7.0:1680:40
+    at Array.forEach (<anonymous>)
+    at ArenaScene.update (arena.js?v=10.7.0:1680:22)
+    at ArenaScene.update (roomManager.js?v=10.7.0:1730:36)
+    at initialize.step (phaser.min.js:1:968179)
+    at initialize.update (phaser.min.js:1:955249)
+    at initialize.step (phaser.min.js:1:76119)
+    at initialize.step (phaser.min.js:1:80333)
+
+ОПТИМИЗАЦИЯ (для старого ноутбука)
+Проблема: игра лагает на старом ноуте, у друга — нет. Скорее всего у тебя браузер рисует через программный WebGL (SwiftShader) или Canvas вместо реального GPU.
+
+Диагностика (2 минуты)
+Открой игру → F12 → вкладка Console → вставь:
+
+js
+GAME.renderer.type
+GAME.renderer.gl?.getParameter(GAME.renderer.gl.RENDERER)
+GAME.loop.actualFps
+type: 1 = Canvas → плохо, всё на CPU.
+
+type: 2 + 37445 = WebGL с реальным GPU → норма.
+
+type: 2 + 37446 = SwiftShader (софтверный рендер) → это и есть причина лагов.
+
+actualFps = текущий FPS.
+
+Что чинить (по убыванию эффекта)
+Пакет 1 — быстрые фиксы, ~+20–30 FPS. Один патч, без переделки:
+
+Кэшировать текст в HUD — setText только когда значение изменилось (сейчас 6 текстов перерисовываются каждый кадр).
+
+setDepth вызывать только при смене ix/iy (сейчас каждый кадр — сортирует весь Display List).
+
+Ранний выход из пустых пулов (снаряды, зоны, телеграфы и т.д.).
+
+playerHidden проверять 10 раз/сек, а не 60.
+
+fps: { target: 30, smoothStep: false } в конфиге Phaser. Стабильные 30 лучше рывков 45.
+
+Уменьшить разрешение 1280×720 → 960×540 + scale FIT. Пикселей в 1.8 раза меньше.
+
+antialias: false, pixelArt: true в конфиге — отключает сглаживание.
+
+Уменьшить пулы: снаряды 40→20, damage texts 28→16, burn sparks 24→12.
+
+Тени врагов и lights — убрать или уменьшить (14 объектов с обновлением каждый кадр).
+
+SETTINGS.particles = 0.5 по умолчанию при FPS < 40.
+
+Пакет 2 — средний, ещё +10–15 FPS:
+
+Запечь тайлы пола в одну RenderTexture (529 спрайтов → 1 объект).
+
+Запечь стены в RenderTexture (92 спрайта → 1).
+
+HUD-подложки — в один спрайт.
+
+Пакет 3 — большой, ещё +10–20 FPS:
+
+Перейти на Phaser Tilemap с Tiled-рендерером (пол = 1 draw call).
+
+Собрать все спрайты врагов в атлас (одна текстура = один батч).
+
+Что делать
+Сначала — диагностика (3 значения). От неё зависит, поможет ли код или нужно снижать разрешение.
+
+Потом — Пакет 1 (быстрые фиксы).
+
+Параллельно — Пакет 2 (RenderTexture).
+
+Пакет 3 — по желанию, если после 1+2 всё ещё не хватает.
+

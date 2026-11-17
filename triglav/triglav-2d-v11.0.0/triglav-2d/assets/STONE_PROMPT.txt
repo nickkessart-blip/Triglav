@@ -1,0 +1,7 @@
+Use case: stylized-concept. Asset type: production TRANSPARENT game sprite ANIMATION ATLAS for a dark Slavic action roguelite. Exactly FOUR columns by FOUR rows, 16 equal cells in a square 1024x1024 atlas if possible. Each figure fully contained in its cell, generous transparent padding, identical size and feet baseline across poses. True alpha transparency, no backgrounds, NO checkerboard painted, NO text, no labels, no frame lines. Bold near-black outlines, rich FLAT cel-colored forms, expressive white eyes and small dark pupils, compact readable original dark fairy-tale characters, elevated three-quarter camera facing right. All same style as ink-drawn blue-cloaked Slavic warrior, bark spirits and ancient mossy buildings.
+Each COLUMN is the SAME character throughout all FOUR rows. ROW 1 idle, ROW 2 walking stride, ROW 3 clear attack pose, ROW 4 recovery pose. No figure crosses a cell.
+STONE biome, granite grey #8a8a9a, deep charcoal cracks, restrained amber rune accents.
+Column 1 STONEHUSK: compact humanoid made of broken grey rock, stone mask face, moss at joints, heavy fists.
+Column 2 ROCKTHROWER: thin angular grey stone creature, one long arm holding round boulder above shoulder. Attack pose throws rock, no bow.
+Column 3 LANDSLIDE: low wide charging stone ram, huge angular block shoulders, blunt stone horns, rubble feet.
+Column 4 SHARDLING: small jagged living rock cluster with sharp grey spikes, tiny white eyes deep in crack, fractured body which can explode into three stones in attack pose, debris stays in cell.

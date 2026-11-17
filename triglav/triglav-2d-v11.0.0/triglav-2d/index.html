@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Триглав — Осколки Мира (v11.0.0)</title>
+
+<link rel="stylesheet" href="rework.css?v=11.0.0">
+<style>
+html,body{
+    margin:0;padding:0;width:100%;height:100%;
+    overflow:hidden;background:#05070d;
+    touch-action:none;-webkit-user-select:none;user-select:none;
+}
+#game{
+    width:100%;
+    height:100%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    touch-action:none;
+}
+canvas{
+    display:block;
+    touch-action:none;
+}
+#rotatehint{
+    display:none;
+    position:fixed;
+    inset:0;
+    z-index:9999;
+    background:#05070d;
+    color:#ffd98d;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    font:700 22px sans-serif;
+    padding:24px;
+}
+@media (orientation:portrait) and (pointer:coarse){
+    #rotatehint{display:flex;}
+}
+</style>
+</head>
+
+<body>
+
+<div id="game"></div>
+
+<div id="rotatehint">
+    ⟳<br>
+    Поверни устройство горизонтально<br>
+    <span style="font-size:14px">
+        Rotate to landscape
+    </span>
+</div>
+
+<script src="js/libs/phaser.min.js"></script>
+<script src="js/data.js?v=11.0.0"></script>
+<script src="js/content-loader.js?v=11.0.0"></script>
+<script src="js/audio.js?v=11.0.0"></script>
+<script src="js/textures.js?v=11.0.0"></script>
+<script src="js/main.js?v=11.0.0"></script>
+<script src="js/mapData.js?v=11.0.0"></script>
+<script src="js/physics.js?v=11.0.0"></script>
+<script src="js/mapLoader.js?v=11.0.0"></script>
+<script src="js/vfx.js?v=11.0.0"></script>
+<script src="js/waveManager.js?v=11.0.0"></script>
+
+<script src="js/scenes/boot.js?v=11.0.0"></script>
+<script src="js/scenes/title.js?v=11.0.0"></script>
+<script src="js/scenes/settings.js?v=11.0.0"></script>
+<script src="js/scenes/hub.js?v=11.0.0"></script>
+<script src="js/scenes/hub_layers.js?v=11.0.0"></script>
+<script src="js/scenes/select.js?v=11.0.0"></script>
+<script src="js/arena.js?v=11.0.0"></script>
+
+<script src="js/roomManager.js?v=11.0.0"></script>
+
+<script src="js/combat.js?v=11.0.0"></script>
+<script src="js/presentation.js?v=11.0.0"></script>
+
+<script src="js/rework-systems.js?v=11.0.0"></script>
+<script src="js/rework-ui.js?v=11.0.0"></script>
+<script src="js/rework-world.js?v=11.0.0"></script>
+<script src="js/rework-gameplay.js?v=11.0.0"></script>
+<script src="js/rework-scenes.js?v=11.0.0"></script>
+
+<script>
+window.addEventListener("load",()=>{
+    if(location.protocol === "file:"){
+        const hint=document.createElement('p');
+        hint.style.cssText='font:20px Arial;color:#ead6b3;padding:50px';
+        hint.textContent='Для запуска распакуйте архив и откройте start.bat (Windows) или start.sh (Linux/macOS).';
+        document.getElementById('game').appendChild(hint);
+        return;
+    }
+    window.GAME = new Phaser.Game({
+        type: Phaser.AUTO,
+        parent: "game",
+        width: 1280,
+        antialias: true,
+        height: 720,
+        backgroundColor: "#05070d",
+        scale:{
+            mode:Phaser.Scale.FIT,
+            autoCenter:Phaser.Scale.CENTER_BOTH
+        },
+        physics:{
+            default:"arcade",
+            arcade:{
+                debug:false,
+                gravity:{ y:0 }
+            }
+        },
+        scene:[
+            BootScene,
+            TitleScene,
+            SettingsScene,
+            HubScene,
+            SelectScene,
+            ArenaScene
+        ]
+    });
+    GAME.events.on(Phaser.Core.Events.BLUR,()=>{const a=GAME.scene.getScene("arena");if(a?.scene.isActive()&&a.canAct())a.togglePause();});
+});
+
+window.addEventListener("pointerdown",()=>{
+    if(window.AudioBus){
+        AudioBus.init();
+        AudioBus.setVols();
+    }
+});
+</script>
+
+</body>
+</html>
